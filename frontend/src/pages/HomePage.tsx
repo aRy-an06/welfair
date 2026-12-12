@@ -262,7 +262,10 @@ export const HomePage: React.FC = () => {
       <section className="space-y-4 wf-fade-up wf-stagger-2">
         <div className="flex items-center justify-between gap-2">
           <div>
-            <h2 className="text-lg sm:text-xl font-extrabold text-[var(--wf-text)] tracking-tight">
+            <h2
+              data-no-translate={language === 'en' || language === 'hi' || language === 'kn' ? 'true' : undefined}
+              className="text-lg sm:text-xl font-extrabold text-[var(--wf-text)] tracking-tight"
+            >
               {t(language, 'recommendedSchemes')}
             </h2>
             {eligibleTotal > 0 && (
@@ -309,14 +312,18 @@ export const HomePage: React.FC = () => {
             className="inline-flex items-center gap-2 bg-[var(--wf-surface-inset)]/80 hover:bg-[var(--wf-surface-inset)] border border-[var(--wf-border)] text-[var(--wf-text)] text-xs font-bold px-3.5 py-2 rounded-lg wf-btn-press"
           >
             <BookmarkCheck className="w-4 h-4 text-[var(--wf-muted)]" />
-            <span>Applications ({applications.length})</span>
+            <span>Applications</span>
+            <span className="tabular-nums">({applications.length})</span>
           </button>
           <button
             onClick={() => navigate('/documents')}
             className="inline-flex items-center gap-2 bg-[var(--wf-surface-inset)]/80 hover:bg-[var(--wf-surface-inset)] border border-[var(--wf-border)] text-[var(--wf-text)] text-xs font-bold px-3.5 py-2 rounded-lg wf-btn-press"
           >
             <FileCheck2 className="w-4 h-4 text-[var(--wf-muted)]" />
-            <span>Documents ({readyDocsCount} ready)</span>
+            <span>Documents</span>
+            <span className="tabular-nums">
+              ({readyDocsCount} <span>Ready</span>)
+            </span>
           </button>
         </div>
       </section>

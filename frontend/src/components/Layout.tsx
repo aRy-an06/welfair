@@ -66,7 +66,9 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 }
               >
                 <Icon className="w-[18px] h-[18px] shrink-0" />
-                <span>{item.label}</span>
+                <span data-no-translate={language === 'en' || language === 'hi' || language === 'kn' ? 'true' : undefined}>
+                  {item.label}
+                </span>
               </NavLink>
             )
           })}
@@ -143,7 +145,6 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               role="switch"
               aria-checked={theme === 'light'}
               aria-label={theme === 'light' ? 'Switch to dark theme' : 'Switch to light theme'}
-              data-no-translate="true"
               onClick={toggleTheme}
               className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-full bg-[var(--wf-surface)] border border-[var(--wf-border)] hover:border-[var(--wf-border-strong)] text-xs font-bold text-[var(--wf-text)] wf-btn-press"
               title={theme === 'light' ? 'Light theme' : 'Dark theme'}
@@ -243,7 +244,12 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                   <div className={`px-2.5 py-1 rounded-full transition-colors ${isActive ? 'bg-[var(--wf-pill-bg)]' : ''}`}>
                     <Icon className="w-4 h-4" />
                   </div>
-                  <span className="mt-0.5 truncate">{item.label}</span>
+                  <span
+                    data-no-translate={language === 'en' || language === 'hi' || language === 'kn' ? 'true' : undefined}
+                    className="mt-0.5 truncate"
+                  >
+                    {item.label}
+                  </span>
                 </>
               )}
             </NavLink>

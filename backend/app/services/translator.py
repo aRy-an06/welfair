@@ -1,4 +1,6 @@
 import asyncio
+import html
+import re
 import httpx
 
 _TRANSLATION_CACHE: dict[tuple[str, str], str] = {}
@@ -8,6 +10,13 @@ _HEADERS = {
         "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
     )
 }
+_HTML_TAG_RE = re.compile(r"</?[a-z][^>]*>", re.IGNORECASE)
+_INDEXED_SEGMENT_RE = re.compile(r"⟦\s*(\d+)\s*⟧\s*([\s\S]*?)(?=⟦\s*\d+\s*⟧|$)")
+
+
+def _sanitize_translation(text: str) -> str:
+    cleaned = _HTML_TAG_RE.sub("", html.unescape(text))
+    return re.sub(r"\s+", " ", cleaned).strip()
 
 
 def _needs_translation(text: str, target_lang: str) -> bool:
@@ -17,11 +26,10 @@ def _needs_translation(text: str, target_lang: str) -> bool:
 
 
 def _is_meaningful_translation(orig: str, translated: str, target_lang: str) -> bool:
-    cleaned = translated.strip()
+    cleaned = _sanitize_translation(translated)
     if not cleaned:
         return False
     if target_lang != "en" and cleaned.lower() == orig.strip().lower():
-        # Pass-through ASCII when translating into a non-English language usually means fallback
         if all(ord(ch) < 128 for ch in orig):
             return False
     return True
@@ -74,7 +82,7 @@ async def _mymemory_single(
         data = resp.json()
         translated = (data.get("responseData") or {}).get("translatedText")
         if translated and isinstance(translated, str):
-            return translated.strip()
+            return _sanitize_translation(translated)
     except Exception:
         return None
     return None
@@ -91,18 +99,21 @@ async def _translate_single(
     if key in _TRANSLATION_CACHE:
         return _TRANSLATION_CACHE[key]
 
+    sl = "en" if source_lang == "auto" and all(ord(ch) < 128 for ch in text) else source_lang
     async with sem:
-        gtx = await _google_gtx_raw(client, text, target_lang, source_lang)
-        if gtx and _is_meaningful_translation(text, gtx, target_lang):
-            _TRANSLATION_CACHE[key] = gtx
-            return gtx
+        gtx = await _google_gtx_raw(client, text, target_lang, sl)
+        if gtx:
+            cleaned_gtx = _sanitize_translation(gtx)
+            if _is_meaningful_translation(text, cleaned_gtx, target_lang):
+                _TRANSLATION_CACHE[key] = cleaned_gtx
+                return cleaned_gtx
 
-        mm = await _mymemory_single(client, text, target_lang, source_lang)
+        mm = await _mymemory_single(client, text, target_lang, sl)
         if mm and _is_meaningful_translation(text, mm, target_lang):
             _TRANSLATION_CACHE[key] = mm
             return mm
 
-    return gtx or text
+    return text
 
 
 async def _translate_batch(
@@ -113,39 +124,40 @@ async def _translate_batch(
     source_lang: str,
 ) -> dict[str, str]:
     normalized = [" ".join(t.splitlines()).strip() for t in batch]
-    joined = "\n".join(normalized)
+    indexed_payload = "\n".join(f"⟦{i}⟧ {item}" for i, item in enumerate(normalized))
+    sl = "en" if source_lang == "auto" and all(all(ord(ch) < 128 for ch in t) for t in batch) else source_lang
 
     async with sem:
-        raw = await _google_gtx_raw(client, joined, target_lang, source_lang)
+        raw = await _google_gtx_raw(client, indexed_payload, target_lang, sl)
 
+    out: dict[str, str] = {}
     if raw:
-        lines = [ln.strip() for ln in raw.split("\n")]
-        if len(lines) == len(batch):
-            out: dict[str, str] = {}
-            all_valid = True
-            for orig, line in zip(batch, lines):
-                if not line:
-                    all_valid = False
-                    break
-                if _is_meaningful_translation(orig, line, target_lang):
-                    _TRANSLATION_CACHE[(target_lang, orig)] = line
-                out[orig] = line
-            if all_valid and any(_is_meaningful_translation(o, out[o], target_lang) for o in batch):
-                return out
+        for m in _INDEXED_SEGMENT_RE.finditer(raw):
+            idx = int(m.group(1))
+            if 0 <= idx < len(batch):
+                orig = batch[idx]
+                cleaned = _sanitize_translation(m.group(2))
+                if _is_meaningful_translation(orig, cleaned, target_lang):
+                    _TRANSLATION_CACHE[(target_lang, orig)] = cleaned
+                    out[orig] = cleaned
 
-    # Fallback per-item (Google single -> MyMemory)
-    singles = await asyncio.gather(
-        *[_translate_single(client, sem, t, target_lang, source_lang) for t in batch]
-    )
-    return dict(zip(batch, singles))
+    missing = [t for t in batch if t not in out]
+    if missing:
+        singles = await asyncio.gather(
+            *[_translate_single(client, sem, t, target_lang, source_lang) for t in missing]
+        )
+        for orig, tr in zip(missing, singles):
+            out[orig] = tr
+
+    return out
 
 
-def _chunk_texts(texts: list[str], max_items: int = 16, max_chars: int = 1350) -> list[list[str]]:
+def _chunk_texts(texts: list[str], max_items: int = 14, max_chars: int = 1000) -> list[list[str]]:
     chunks: list[list[str]] = []
     current: list[str] = []
     cur_len = 0
     for item in texts:
-        item_len = len(item) + 1
+        item_len = len(item) + 8
         if current and (len(current) >= max_items or cur_len + item_len > max_chars):
             chunks.append(current)
             current = [item]
@@ -163,7 +175,7 @@ async def translate_texts(
     target_lang: str,
     source_lang: str = "auto",
 ) -> dict[str, str]:
-    """Translate a list of strings concurrently to target_lang with batching, fallbacks, and caching."""
+    """Translate a list of strings concurrently to target_lang with indexed batching, fallbacks, and caching."""
     unique_texts = [t for t in dict.fromkeys(texts) if t and t.strip()]
     if not unique_texts:
         return {}
@@ -182,16 +194,14 @@ async def translate_texts(
         else:
             pending.append(t)
 
-    if not pending:
-        return results
+    if pending:
+        chunks = _chunk_texts(pending)
+        sem = asyncio.Semaphore(3)
+        async with httpx.AsyncClient(timeout=8.0, follow_redirects=True) as client:
+            batch_maps = await asyncio.gather(
+                *[_translate_batch(client, sem, ch, target_lang, source_lang) for ch in chunks]
+            )
+            for bmap in batch_maps:
+                results.update(bmap)
 
-    chunks = _chunk_texts(pending)
-    sem = asyncio.Semaphore(6)
-    async with httpx.AsyncClient(timeout=15.0, follow_redirects=True) as client:
-        chunk_maps = await asyncio.gather(
-            *[_translate_batch(client, sem, c, target_lang, source_lang) for c in chunks]
-        )
-        for m in chunk_maps:
-            results.update(m)
-
-    return results
+    return {t: results.get(t, t) for t in unique_texts}

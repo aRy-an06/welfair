@@ -65,8 +65,17 @@ export const ExplorePage: React.FC = () => {
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
         <div>
           <h1 className="text-2xl sm:text-3xl font-extrabold text-[var(--wf-text)] tracking-tight">Explore Schemes</h1>
-          <p className="text-xs sm:text-sm text-[var(--wf-muted)] mt-1">
-            {loading ? 'Loading...' : `${filtered.length} of ${results.length} schemes`}
+          <p className="text-xs sm:text-sm text-[var(--wf-muted)] mt-1 flex items-center gap-1">
+            {loading ? (
+              <span key="loading">Loading...</span>
+            ) : (
+              <span key="loaded" className="inline-flex items-center gap-1">
+                <span className="tabular-nums">{filtered.length}</span>
+                <span>/</span>
+                <span className="tabular-nums">{results.length}</span>
+                <span>schemes</span>
+              </span>
+            )}
           </p>
         </div>
         {fromOffline && (
