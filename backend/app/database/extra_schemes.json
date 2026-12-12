@@ -1,0 +1,1978 @@
+[
+  {
+    "id": "scheme_001",
+    "ministry_or_state": "Ministry of Chemicals and Fertilizers",
+    "scheme_name": "Market Development Assistance",
+    "tags": ["Fertilizer", "Institute", "Manufacturer", "Operator", "Subsidy"],
+    "details": "Launched by the Ministry of Chemicals & Fertilizers, Department of Fertilizers, to promote organic fertilizers produced at plants under the umbrella Galvanizing Organic Bio-Agro Resources Dhan (GOBARdhan) initiative covering various Bio-Gas and Compressed Bio-Gas support schemes.",
+    "benefits": [
+      "Market Development Assistance of ₹1,500/- per Metric Tonne for the sale of Fermented Organic Manure (FOM), Liquid Fermented Organic Manure (LFOM), and enriched Phosphate Rich Organic Manure (PROM).",
+      "Corpus of ₹3,60,00,00,000/- available for research gap funding for Central and State Research Institutes or non-private fertilizer cooperatives.",
+      "Total budget outlay of ₹14,51,82,00,000/- for three years (FY 2023-24 to FY 2025-26)."
+    ],
+    "eligibility": [
+      "Manufacturing-cum-marketing entity, CBG operator, Bio-gas operator, marketer, or distributor under the GOBARdhan initiative.",
+      "Fertilizer Marketing Company marketing organic fertilizers produced at Bio-Gas or CBG plants under SATAT, Waste to Energy, or Swachh Bharat Mission.",
+      "Units must be registered on the GOBARdhan portal of the Department of Drinking Water & Sanitation.",
+      "Organic fertilizers must be marketed in packed form and conform to Fertilizer Control Order (FCO), 1985 specifications."
+    ],
+    "exclusions": [],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Access the Unified GOBARdhan portal and register Bio-Gas/CBG manufacturing units.",
+      "Step 2: Submit plant and operational details to obtain the mandatory registration number.",
+      "Step 3: Submit a physical letter intimating willingness to market organic fertilizers to the Department of Fertilizers along with Annexure-I or Annexure-II.",
+      "Step 4: Register on the Integrated Fertilizer Management System (iFMS) portal to get a unique ID.",
+      "Step 5: Upload production, sales, MRP, stock, and quality certificates on iFMS.",
+      "Step 6: Conduct batch-wise/dispatch-wise quality testing at accredited labs and obtain the 'B2-MDA' certificate.",
+      "Step 7: Generate DBT claims through iFMS within two months of the sale month and submit with the Quality Certificate."
+    ],
+    "documents_required": [
+      "Letter Intimating Willingness to Market Organic Fertilizers",
+      "Purchasing Agreement for Supply of FOM/LFOM/PROM (if applicable)",
+      "Annexure-I (Fertilizer Marketing Companies) / Annexure-II (Manufacturers)",
+      "Company TIN Certificate & PAN Card",
+      "Bank Account Details",
+      "GOBARdhan Portal Registration Certificate",
+      "Quantity Certificate (Proforma 'B1-MDA') & Quality Certificate (Proforma 'B2-MDA')",
+      "Quality Test Report from Government Notified or NABL Accredited Lab",
+      "CA/Statutory Auditor Digitally Signed Claim Proforma",
+      "Stock Registers, Daily Production Reports, Dispatch Advice, Gate Passes, and Sales Invoices"
+    ]
+  },
+  {
+    "id": "scheme_002",
+    "ministry_or_state": "Ministry of Rural Development",
+    "scheme_name": "Indira Gandhi National Disability Pension Scheme",
+    "tags": ["Below Poverty Line - BPL", "Differently Abled", "Pension"],
+    "details": "Launched in February 2009 under the National Social Assistance Program (NSAP) by the Ministry of Rural Development to provide monthly pensions to persons with severe disabilities living below the poverty line.",
+    "benefits": [
+      "Pension of ₹300/- per month for Divyangjan aged 18–79 years.",
+      "Pension of ₹500/- per month for Divyangjan aged 80 years and above."
+    ],
+    "eligibility": [
+      "Resident of India aged 18 years and above.",
+      "Physically or mentally disabled person with 80% or more disability (dwarfs are also eligible).",
+      "Must belong to a Below Poverty Line (BPL) household."
+    ],
+    "exclusions": [],
+    "application_mode": ["Online", "Offline"],
+    "application_process": [
+      "Step 1: Download the UMANG App or visit https://web.umang.gov.in/web_new/home.",
+      "Step 2: Log in using mobile number and OTP, then search for NSAP.",
+      "Step 3: Click 'Apply Online', fill in basic details, choose payment mode, upload photo, and submit."
+    ],
+    "documents_required": [
+      "BPL Card",
+      "Aadhaar Card",
+      "Age Proof (Birth certificate, school certificate, ration card, EPIC, or Government Medical Officer certificate)",
+      "Disability Certificate (80% and above issued by CMO, CHC, or PHC)",
+      "Passport Size Photographs"
+    ]
+  },
+  {
+    "id": "scheme_003",
+    "ministry_or_state": "Ministry of Minority Affairs",
+    "scheme_name": "Pradhan Mantri Virasat ka Samvardhan (PM VIKAS)",
+    "tags": ["Education Of School Dropouts", "Minorities", "Skill Development", "Socio-economic Empowerment", "Women Entrepreneurship"],
+    "details": "A Central Sector Scheme converging five erstwhile schemes ('Seekho Aur Kamao', 'Nai Manzil', 'Nai Roshni', 'USTTAD', and 'Hamari Dharohar') focusing on socio-economic empowerment of six notified minority communities through skilling, women leadership, open schooling education, and infrastructure development.",
+    "benefits": [
+      "Skill training in both traditional crafts and modern sectors.",
+      "Bridge education support for school dropouts (8th, 10th, and 12th standard) via NIOS.",
+      "Leadership and entrepreneurship support for women, including credit and market linkages.",
+      "Stipend support to trainees."
+    ],
+    "eligibility": [
+      "Indian nationals belonging to six notified minority communities: Muslims, Christians, Sikhs, Buddhists, Jains, and Parsis (up to 25% EWS non-minority candidates permitted in traditional skilling and 15% in other components).",
+      "Age: 14–45 years for skilling and education; 18–45 years for Women Leadership and Entrepreneurship.",
+      "Earmarking: Minimum 33% seats for women in Skilling, 50% in Education, and 100% in Women Leadership; 3% reservation for PwDs.",
+      "Education qualification as per NSQF norms (skilling) and NIOS norms (education)."
+    ],
+    "exclusions": [],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Visit the SIDH Portal (https://www.skillindiadigital.gov.in/), register as a Candidate, and complete e-KYC.",
+      "Step 2: Set up account password/PIN, verify mobile via OTP, and update profile details.",
+      "Step 3: Search for PM VIKAS courses/batches on the dashboard.",
+      "Step 4: Apply for up to five preferred batches.",
+      "Step 5: Accept the enrolment invitation after training partner approval and track status under 'Applications'."
+    ],
+    "documents_required": [
+      "Aadhaar Card and Aadhaar-linked bank account details",
+      "EWS Certificate (for non-minority candidates)",
+      "Educational Qualification certificates"
+    ]
+  },
+  {
+    "id": "scheme_004",
+    "ministry_or_state": "Ministry of Culture",
+    "scheme_name": "Financial Assistance for Tagore Cultural Complexes (TCC)",
+    "tags": ["Art And Culture", "Dance", "Music", "Tagore"],
+    "details": "A component under the 'Scheme of Financial Assistance for Creation of Cultural Infrastructure' to foster and coordinate cultural activities across States/UTs in music, drama, dance, literature, and fine arts by establishing multi-dimensional centres of excellence.",
+    "benefits": [
+      "Financial assistance normally up to ₹15 crores per project (up to ₹50 crores in rare cases of outstanding merit).",
+      "Central assistance covers up to 60% of approved project cost (40% borne by State/UT/NGO), and up to 90% for North Eastern Region (NER) projects (10% matching share).",
+      "0.5% of project cost may be released for Detailed Project Report (DPR) preparation."
+    ],
+    "eligibility": [
+      "Registered Society (under Act XXI of 1860 or similar), Trust, or Not-for-Profit Company in existence for at least 3 years.",
+      "Charter primarily devoted to preservation, propagation, and promotion of Indian arts and culture, with active work for at least 3 years.",
+      "Capable of arranging the 40% (or 10% for NER) matching share and meeting recurring costs.",
+      "Inspected and recommended by an appropriate Central or State/UT agency."
+    ],
+    "exclusions": ["Cost of land is not included in the matching share."],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Download and fill the prescribed application proforma from the Ministry of Culture website.",
+      "Step 2: Submit the completed application along with all mandatory documents to the Under Secretary, P.Arts-II Section, Ministry of Culture, New Delhi."
+    ],
+    "documents_required": [
+      "Project proposal with feasibility report, building plan, cost estimate, and completion timeline",
+      "Maintenance & operation plan",
+      "Proof of land ownership and matching funds (bank statement/loan/govt support)",
+      "For NGOs: Registration certificate/Trust deed, MoA, list of board members, 3 years organization profile, 3 years audited accounts & IT assessments, PAN, 12A/80G, Board resolution, Stamp paper bond, NGO Darpan ID, and ECS bank authorization",
+      "For Govt Agencies: PFMS registration details and bank authorization letter"
+    ]
+  },
+  {
+    "id": "scheme_005",
+    "ministry_or_state": "Ministry of Communications",
+    "scheme_name": "National Savings Time Deposit (TD)",
+    "tags": ["Banking", "Money", "Savings Account", "Time Deposit"],
+    "details": "Operated by the Department of Posts, offering fixed-tenure time deposits (1, 2, 3, and 5 years) with quarterly compounding and annual interest payouts.",
+    "benefits": [
+      "Interest rates (Q4 FY 2023-24 reference): 1-Year TD: 6.9%, 2-Year TD: 7.0%, 3-Year TD: 7.1%, 5-Year TD: 7.5% per annum.",
+      "Minimum deposit of ₹1,000/- (in multiples of ₹100/-) with no maximum investment limit.",
+      "Investments in 5-year TD qualify for tax deduction under Section 80C of the Income Tax Act, 1961."
+    ],
+    "eligibility": [
+      "Resident citizen of India.",
+      "Can be opened by a single adult, jointly by up to three adults (Joint A or Joint B), a guardian on behalf of a minor/person of unsound mind, or a minor aged 10 years and above.",
+      "Any number of accounts can be opened."
+    ],
+    "exclusions": [],
+    "application_mode": ["Offline", "Online"],
+    "application_process": [
+      "Step 1: Visit the nearest Post Office and collect the Account Opening Form and KYC Form (or use Post Office e-Banking/Mobile Banking if holding a Post Office Savings Account).",
+      "Step 2: Fill out the forms and attach KYC documents.",
+      "Step 3: Submit forms at the counter and deposit the initial amount."
+    ],
+    "documents_required": [
+      "Duly filled and signed Account Opening Form",
+      "Identity Proof (Aadhaar Card / PAN Card / Voter ID / Passport)",
+      "Address Proof (Aadhaar Card / Utility Bill / Bank Statement)",
+      "Passport-size photographs"
+    ]
+  },
+  {
+    "id": "scheme_006",
+    "ministry_or_state": "Ministry of Education",
+    "scheme_name": "Post Graduate Indira Gandhi Scholarship For Single Girl Child",
+    "tags": ["Girl Child", "Scholarship"],
+    "details": "A UGC scholarship scheme supporting postgraduate education of single girl children admitted to the first year of full-time non-professional PG courses to recognize small family norms.",
+    "benefits": [
+      "Fellowship of ₹36,200/- per annum for two years (full duration of PG course) via DBT.",
+      "3,000 fresh scholarships awarded annually."
+    ],
+    "eligibility": [
+      "Citizen of India and the only girl child in the family (no brothers; twin/fraternal daughters are also eligible).",
+      "Age must not exceed 30 years at the time of admission to the 1st year of PG.",
+      "Admitted to a regular, full-time 1st-year non-professional Master's degree course at a recognized university/PG college."
+    ],
+    "exclusions": [
+      "Distance education mode PG courses.",
+      "Deemed Universities not receiving Central/State Government funds.",
+      "Families having both a son and a daughter."
+    ],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Apply online on the National Scholarship Portal (NSP) following the UGC notification.",
+      "Step 2: Host institution verifies the online application.",
+      "Step 3: Institutions are expected not to charge tuition fees to selected girl students."
+    ],
+    "documents_required": [
+      "Aadhaar Card",
+      "Proof of admission into a recognized Master's degree course",
+      "Joining Report (Annexure-I)",
+      "Affidavit regarding Single Girl Child status (Annexure-II)",
+      "Copy of Bank Passbook",
+      "Birth Certificate or Class 10th Marksheet"
+    ]
+  },
+  {
+    "id": "scheme_007",
+    "ministry_or_state": "Ministry of Commerce and Industry",
+    "scheme_name": "Coffee Development Programme in North Eastern Region: Expansion of Coffee",
+    "tags": ["Agriculture", "DBT", "Farmer", "Subsidy"],
+    "details": "A sub-component of the Integrated Coffee Development Project implemented by the Coffee Board to facilitate afforestation in Jhum lands and settle tribals on a permanent footing.",
+    "benefits": [
+      "50% subsidy on the unit cost of ₹1,00,000/- per hectare (i.e., ₹50,000/- per hectare).",
+      "Released in two installments (60% first installment, 40% second installment) via EFT/RTGS/NEFT."
+    ],
+    "eligibility": [
+      "Applicant must be a tribal grower in the North Eastern Region.",
+      "Area must be certified suitable for coffee cultivation by Coffee Board officers.",
+      "Seed material must be procured exclusively from the Coffee Board."
+    ],
+    "exclusions": [],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Apply to the jurisdictional Coffee Board extension office.",
+      "Step 2: Joint Director / Deputy Director (Extension) verifies claim admissibility and releases installments to the grower's bank account."
+    ],
+    "documents_required": [
+      "Prescribed application form",
+      "Tribal community certificate",
+      "Land suitability/possession records",
+      "Seed procurement proof from Coffee Board",
+      "Bank account details"
+    ]
+  },
+  {
+    "id": "scheme_008",
+    "ministry_or_state": "The Lokpal of India",
+    "scheme_name": "The Lokpal of India Internship Scheme",
+    "tags": ["Financial Assistance", "Internship", "Stipend", "Student"],
+    "details": "A 6-week full-time internship program allowing students to learn about anti-corruption laws (Lokpal and Lokayuktas Act, Prevention of Corruption Act, CVC Act) and the functioning of oversight institutions.",
+    "benefits": [
+      "Stipend of ₹10,000/- per month.",
+      "Completion certificate upon successful completion.",
+      "Workspace, internet, and office facilities (interns must bring their own laptop)."
+    ],
+    "eligibility": [
+      "Student pursuing a regular UG or PG degree in Law, Political Science, Public Administration, Public Policy, Management, Economics, or Human Rights.",
+      "Minimum 75% marks in Class 12.",
+      "UG students must have completed at least 2 years with minimum 55% aggregate; PG students must have minimum 55% aggregate in graduation."
+    ],
+    "exclusions": [],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Apply through the candidate's Institute/College/University using the annexed application form.",
+      "Step 2: Attach self-attested copies of mandatory documents.",
+      "Step 3: Submit via post or email to Deputy Secretary (Admn.), Lokpal of India, Plot No. 6, Phase-II, Vasant Kunj Institutional Area, New Delhi-110070 (lokpal.us@gov.in).",
+      "Step 4: Obtain submission acknowledgment receipt."
+    ],
+    "documents_required": [
+      "Annexed Application Form sponsored by Institute/University",
+      "Educational Certificates/Marksheets",
+      "Recommendation Certificate"
+    ]
+  },
+  {
+    "id": "scheme_009",
+    "ministry_or_state": "Ministry of Agriculture and Farmers Welfare",
+    "scheme_name": "Rashtriya Krishi Vigyan Puraskar",
+    "tags": ["Award", "Farmer", "Krishi", "Sciences", "Technologies"],
+    "details": "Instituted under ICAR to recognize and honor scientists and technical personnel for outstanding contributions in agriculture, education, extension, and allied sciences across 5 award categories.",
+    "benefits": [
+      "Sanad (certificate) signed by the Hon'ble Union Minister of Agriculture & Farmers Welfare & President, ICAR.",
+      "Inclusion of citation and photograph in a commemorative brochure released at the award ceremony."
+    ],
+    "eligibility": [
+      "Indian scientist working in agriculture or allied fields in ICAR institutes, public agricultural institutions, or Krishi Vigyan Kendras with a clean service record over the last 5 years.",
+      "Age limits: Below 60 years for Innovation & Technology, Research, Interdisciplinary Team Leader, and Woman Scientist categories; below 45 years for Young Scientist category (must hold Ph.D. and regular position)."
+    ],
+    "exclusions": ["Can apply under only one category per year; proxy receipt of award is not allowed except posthumously."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Visit the official portal and register as an Individual or Organization using Aadhaar, mobile, and email.",
+      "Step 2: Log in, select Rashtriya Krishi Vigyan Puraskar, and click 'Nominate / Apply Now'.",
+      "Step 3: Fill in mandatory fields and submit the online application."
+    ],
+    "documents_required": [
+      "Filled online application",
+      "Details and proven impact of work (papers, patents, societal/economic/environmental impact)",
+      "Clean service record certificate endorsed by Head of Institution"
+    ]
+  },
+  {
+    "id": "scheme_010",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "Dr Ambedkar Central Sector Scheme of Interest Subsidy on Educational Loans for Overseas Studies for OBCs and EBCs",
+    "tags": ["Economically Backward Class", "Education", "Interest", "Loan", "Other Backward Class", "Subsidy"],
+    "details": "Provides full interest subsidy during the moratorium period on education loans taken from scheduled banks under the IBA scheme for OBC and EBC students pursuing approved Masters, M.Phil., or Ph.D. courses abroad.",
+    "benefits": [
+      "100% interest subsidy borne by Government of India during the moratorium period (course period plus 1 year, or 6 months after getting a job, whichever is earlier) on loan amounts up to ₹20,00,000/-.",
+      "Minimum 50% of annual outlay is earmarked for female candidates."
+    ],
+    "eligibility": [
+      "Student belonging to OBC or EBC category who has secured admission to an approved Masters, M.Phil., or Ph.D. course abroad.",
+      "Must have availed an education loan from a scheduled bank under the IBA Education Loan Scheme.",
+      "Total annual family/applicant income from all sources must not exceed ₹8,00,000/-."
+    ],
+    "exclusions": ["Principal installments and interest accruing after the moratorium period are not covered."],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Avail an IBA-linked education loan through the designated Nodal Bank.",
+      "Step 2: Submit subsidy claim documents through the Nodal Bank as per laid-down procedures.",
+      "Step 3: Applications are examined and recommended quarterly by the Ministry's Recommendatory Committee."
+    ],
+    "documents_required": [
+      "Passport-sized photograph",
+      "Aadhaar Number and Aadhaar-linked bank account details",
+      "Proof of Educational Qualification & Bonafide/Admission Certificate",
+      "OBC Caste Certificate (for OBC applicants)",
+      "Income Certificate (ITR / Form 16 / Audited Accounts / State Authority certificate)"
+    ]
+  },
+  {
+    "id": "scheme_011",
+    "ministry_or_state": "Ministry of Education",
+    "scheme_name": "Study in India Programme",
+    "tags": ["Courses", "Financial Assistance", "Higher Education", "International Student"],
+    "details": "A centralized digital platform by the Department of Higher Education (in coordination with MHA and MEA) facilitating admission, tuition fee waivers, and visa/FRRO support for international students seeking higher education in India.",
+    "benefits": [
+      "Single portal for registration, application to 8,000+ courses across NAAC/NIRF-ranked institutions, and visa/FRRO support.",
+      "Tuition fee waivers ranging from 10% to 100% subject to institute discretion (no direct scholarship provided by the programme).",
+      "24x7 student support center."
+    ],
+    "eligibility": [
+      "Foreign national possessing a valid passport and meeting qualifying academic and language requirements.",
+      "Must apply exclusively through the Study in India portal."
+    ],
+    "exclusions": ["Indian nationals are not eligible.", "Admissions secured outside the Study in India portal are not covered."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register on the Study in India portal to generate a Unique Student ID.",
+      "Step 2: Plan budget and select preferred courses/institutions.",
+      "Step 3: Submit online application and check allotment results.",
+      "Step 4: Complete admission formalities and apply for student visa."
+    ],
+    "documents_required": [
+      "Valid Passport",
+      "Academic Qualification Certificates & Transcripts/Mark Sheets",
+      "Recent Passport Size Photograph",
+      "Proof of Date of Birth",
+      "English Language Proficiency Certificate (if required by institute)",
+      "Offer Letter issued through Study in India portal"
+    ]
+  },
+  {
+    "id": "scheme_012",
+    "ministry_or_state": "Ministry of Education",
+    "scheme_name": "Free Education For Sports Medal Winners / Participants Of National/ International Events",
+    "tags": ["Education", "Sports"],
+    "details": "Introduced by UGC to reimburse tuition fees, hostel charges, kit allowances, and stipends for medal-winning national sportspersons and international participants pursuing higher education.",
+    "benefits": [
+      "Olympics / World Championship (>20 countries) participants & medalists, or Commonwealth/Asian/Afro-Asian medalists: 100% actual tuition & hostel fees for UG/PG/Diploma; ₹7,500/month + actual fees for M.Phil./MBA; JRF scale for Ph.D.; ₹15,000/annum kit allowance.",
+      "World Championship (<20 countries) / Commonwealth / Asian participants or Asian Championship medalists: Same fee/stipend coverage + ₹10,000/annum kit allowance.",
+      "Asian Championship / World University Games participants or SAF Games medalists: Same fee/stipend coverage + ₹7,500/annum kit allowance.",
+      "SAF Games participants or National-level medalists: 75% actual tuition fees for UG/PG/Diploma; ₹5,000/month + actuals for M.Phil./MBA; ₹7,500/month + actuals for Ph.D.; ₹6,000/annum kit allowance."
+    ],
+    "eligibility": [
+      "Medal winners of National Games or participants in recognized international sporting events (recognized by WUS, IOC, OCA).",
+      "Admitted to UGC Section 2(f) & 12(B) colleges/universities, Section 3 Deemed Universities eligible for grants, Central/State funded institutions, or Institutes of National Importance.",
+      "Continuance depends on subsequent sports and academic performance."
+    ],
+    "exclusions": ["Scholarship may be cancelled for misconduct or frequent examination failure."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Download the prescribed application form from UGC guidelines.",
+      "Step 2: Fill in details and attach sports participation/medal certificates attested by the Registrar/Principal.",
+      "Step 3: Submit through the host University/College to UGC for reimbursement."
+    ],
+    "documents_required": [
+      "Prescribed Application Form",
+      "Attested Certificate of sports participation or medal winning",
+      "University/Institution annual statements, progress report, and utilization certificate"
+    ]
+  },
+  {
+    "id": "scheme_013",
+    "ministry_or_state": "Ministry of Science and Technology",
+    "scheme_name": "Biotechnology Research Innovation And Entrepreneurship Development (Bio-RIDE)",
+    "tags": ["Entrepreneurship", "Grant", "Incubation", "Innovation", "Institution", "Mentorship", "Research"],
+    "details": "Implemented by DBT and BIRAC (2021-22 to 2025-26, outlay ₹9,197 crore) to foster sustainable green growth and bioeconomy through seed funding, incubation, extramural research grants, and shared biomanufacturing/Bio-AI infrastructure.",
+    "benefits": [
+      "Seed funding, incubation, and mentorship for biotech startups.",
+      "Extramural grants for researchers and academic institutions.",
+      "Capital assistance up to ₹50 crore for Bio-AI Hubs, ₹65 crore for Biofoundries, and ₹75 crore for Biomanufacturing Hubs.",
+      "Coordinating hubs eligible for up to ₹50 lakh/year operational budget."
+    ],
+    "eligibility": [
+      "Legally registered for-profit or not-for-profit entity in India with prior experience in bio-services or biomanufacturing.",
+      "Startups/SMEs/industries must have at least 51% stake owned by resident Indian citizens and contribute at least 30% of project cost in cash (excluding land/construction).",
+      "Not blacklisted by Central/State Govt or PSUs, and free of major pending litigation."
+    ],
+    "exclusions": [],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Monitor DBT and BIRAC portals for periodic national calls for proposals.",
+      "Step 2: Submit an Expression of Interest (if requested).",
+      "Step 3: Submit the complete project proposal online before the deadline.",
+      "Step 4: Undergo Preliminary Screening, Selection Committee presentation, Financial Evaluation, and Apex Committee approval."
+    ],
+    "documents_required": [
+      "Entity Registration & Taxation Registration Certificates",
+      "Proof of Prior Experience in Bio-Services/Biomanufacturing",
+      "Self-Declaration of Not Being Blacklisted",
+      "Shareholding Pattern Document (for Startups/SMEs/Industries)",
+      "Detailed Project Proposal & Sustainability Business Plan",
+      "Regulatory Clearances & Grant Agreement (post-selection)"
+    ]
+  },
+  {
+    "id": "scheme_014",
+    "ministry_or_state": "Ministry of Commerce and Industry",
+    "scheme_name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices: Post-Harvest Improvement (QGBG)",
+    "tags": ["Agriculture", "Farmer", "Farming", "Spices Board"],
+    "details": "Implemented by the Spices Board (2021-22 to 2025-26) to strengthen Spice Producer Groups (SPGs) in identified clusters to meet quality, safety, and traceability standards.",
+    "benefits": [
+      "Maximum assistance of ₹25 lakh per SPG across four components:",
+      "1. Post-harvest machine/equipment bank: Up to 90% cost (max ₹15 lakh/SPG for 2 machines).",
+      "2. IT support for online traceability platforms: ₹1.28 lakh/SPG.",
+      "3. Establishment of 0.4 ha GAP plot: ₹1.50 lakh/SPG (max ₹0.50 lakh/year for 3 years).",
+      "4. Technical manpower support: ₹0.20 lakh/person/month for 3 consecutive years."
+    ],
+    "eligibility": [
+      "Registered legal entity such as FPO, FPC, SHG, or SPS capable of signing an MoU with the Spices Board.",
+      "Located in spice-growing States/regions, preferably ODOP clusters or collaborative project areas."
+    ],
+    "exclusions": ["Entities restricted from receiving external assistance other than promoting/sponsoring agencies."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register on the ServicesPlus portal and verify via OTP.",
+      "Step 2: Log in, select the Spices Board QGBG service, fill in group details, and submit.",
+      "Step 3: Undergo physical office/facility inspection by Spices Board officers, sign MoU, and submit purchase/installation proofs."
+    ],
+    "documents_required": [
+      "Legal entity registration proof & list of office bearers",
+      "Registered office location document",
+      "List of active members with spice cultivation area and estimated production",
+      "Details of existing buy-back arrangements and prior assistance received",
+      "Purchase invoices and payment proofs from Spices Board empaneled manufacturers"
+    ]
+  },
+  {
+    "id": "scheme_015",
+    "ministry_or_state": "Ministry of Science and Technology",
+    "scheme_name": "DBT-Research Associateship (DBT-RA)",
+    "tags": ["Bio-Technology", "Education", "Employment"],
+    "details": "Nurtures young postdoctoral researchers and scientists in modern areas of biology and biotechnology.",
+    "benefits": [
+      "Fellowship stipend of ₹55,000/- per month plus HRA and other benefits.",
+      "Tenable for 2 years, extendable for another 2 years based on satisfactory performance."
+    ],
+    "eligibility": [
+      "Ph.D., M.D., or M.S. degree in a relevant field with a good academic record.",
+      "Upper age limit: 40 years for male candidates and 45 years for female candidates.",
+      "Employed applicants must relinquish their current job upon selection; can be availed only once in a career."
+    ],
+    "exclusions": [],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register and log in on the DBT-RA Online Portal (https://ra.dbtindia.gov.in/).",
+      "Step 2: Fill in personal, academic, research, mentor, host institution, and referee details.",
+      "Step 3: Submit the form; automated emails are sent to referees to upload recommendation letters before the deadline."
+    ],
+    "documents_required": [
+      "Self-attested PDF of Date of Birth certificate",
+      "Self-attested PDF copies of degree certificates",
+      "Consent letter from the proposed mentor (in prescribed format)",
+      "Letters of recommendation uploaded directly by referees"
+    ]
+  },
+  {
+    "id": "scheme_016",
+    "ministry_or_state": "Ministry of Science and Technology",
+    "scheme_name": "Innovation in Science Pursuit for Inspired Research – Scholarship for Higher Education (INSPIRE-SHE)",
+    "tags": ["Higher Education", "Postgraduate", "Scholarship", "Student", "Undergraduate"],
+    "details": "Department of Science and Technology (DST) scholarship attracting meritorious youth to study basic and natural sciences at UG and PG levels and pursue research careers.",
+    "benefits": [
+      "Scholarship of ₹5,000/- per month (₹60,000/- per year) via DBT for B.Sc., B.S., B.Sc. (Research), or Integrated M.Sc./M.S. in basic/natural sciences.",
+      "Mentorship grant of ₹20,000/- per year during the 3rd and 4th years of the scholarship."
+    ],
+    "eligibility": [
+      "Age between 17 and 22 years.",
+      "Must have passed Class 12th in 2025 and enrolled in recognized natural/basic science courses in India.",
+      "Selection priority: (1) Top 1% in Class 12 board enrolled in Integrated M.Sc./BS-MS; (2) Top 10,000 rank in JEE/NEET, NTSE, JBNSTS, or International Olympiad medalists; (3) Top 1% in Class 12 board enrolled in B.Sc./B.S."
+    ],
+    "exclusions": ["Students who passed Class 12th in any year other than 2025."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register on the INSPIRE portal (https://www.online-inspire.gov.in) using a personal email ID.",
+      "Step 2: Download the Endorsement Form and get it signed by the Principal/Director/Registrar.",
+      "Step 3: Scan documents in prescribed sizes/formats, complete the online application, and submit."
+    ],
+    "documents_required": [
+      "Passport Size Photograph (JPEG, max 50 KB)",
+      "Class 10th Marksheet/Certificate for DOB (PDF, max 1 MB)",
+      "Class 12th Marksheet (PDF, max 1 MB)",
+      "Signed Endorsement Form from Head of Institution (PDF, max 1 MB)",
+      "Board Eligibility/Advisory Note & Rank/Award Certificate (if applicable)"
+    ]
+  },
+  {
+    "id": "scheme_017",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "National Awards For Outstanding Services In Prevention Of Alcoholism And Substance Abuse: Best Educational Institution",
+    "tags": ["Alcoholism", "Award", "Drug Abuse", "Rehabilitation"],
+    "details": "Biennial national award recognizing institutions and individuals for outstanding work in awareness generation, prevention of alcoholism/substance abuse, and rehabilitation of victims.",
+    "benefits": [
+      "Citation, Memento, and Cash award of ₹2,00,000/- (7 awardees total, 1 per category).",
+      "Conferred in New Delhi on 26th June with travel, boarding, and lodging covered for the awardee and one companion."
+    ],
+    "eligibility": [
+      "University or College imparting post-matric education working in prevention of alcoholism/substance abuse for at least 5 years.",
+      "Must be actively conducting youth awareness, collaborating with State/UT authorities, networking with NGOs/CBOs, and incorporating drug-prevention lessons in curriculum.",
+      "Must be nominated in writing by an authorized agency/person (Ministries, State Govts, UGC, AICTE, District Collector, past awardees, etc.)."
+    ],
+    "exclusions": ["Self-nominations are not considered.", "Past awardees are ineligible for the next three award cycles; tobacco products are excluded from substance scope."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Authorized nominating agency/person logs into the National Awards Portal (MHA).",
+      "Step 2: Fill in the nomination proforma in Hindi or English and submit online."
+    ],
+    "documents_required": [
+      "Registration Certificate / MoA and Proof of Organization Category",
+      "Address Proof",
+      "Last 5 years General Body Meeting minutes, Annual Reports, and Audited Balance Sheets",
+      "Copies of publications, past honors, and proof of drug de-addiction/prevention projects over the past 10 years"
+    ]
+  },
+  {
+    "id": "scheme_018",
+    "ministry_or_state": "Ministry of Agriculture and Farmers Welfare",
+    "scheme_name": "IASRI Scholarship For M.Sc And Ph.D",
+    "tags": ["Agricultural", "IASRI", "Scholarship"],
+    "details": "Fellowships offered to students admitted to M.Sc. (Agricultural Statistics / Computer Application) and Ph.D. (Agricultural Statistics) programs at ICAR-IASRI in collaboration with IARI.",
+    "benefits": [
+      "M.Sc. scholarship/fellowship of ₹7,500/- per month.",
+      "Annual contingent grant of ₹6,000/- per annum for study tours, books, experimental materials, and thesis preparation."
+    ],
+    "eligibility": [
+      "Minimum age of 19 years as of 31st July of the admission year.",
+      "B.Sc. in Agriculture/Horticulture/Forestry/Agroforestry/Sericulture/Agricultural Marketing or B.Sc. (10+2+3) with 60% marks/OGPA (55% for SC/ST/PH).",
+      "Admission through ICAR All India Combined Competitive Examination (foreign students sponsored by GoI/ICAR are exempted from written test/interview)."
+    ],
+    "exclusions": [],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Visit http://pgs.iasri.res.in and register.",
+      "Step 2: Log in, select the Admission Scheme, and fill in personal and educational details.",
+      "Step 3: Upload photograph (10–100 KB), signature (10–20 KB), and academic documents.",
+      "Step 4: Pay the ₹400/- non-refundable application fee online, enter UTR details, and submit."
+    ],
+    "documents_required": [
+      "Scanned Photograph (10–100 KB) & Signature (10–20 KB)",
+      "All academic certificates/marksheets from Matriculation to Qualifying Degree",
+      "Online fee payment UTR details"
+    ]
+  },
+  {
+    "id": "scheme_019",
+    "ministry_or_state": "Ministry of Science and Technology",
+    "scheme_name": "SITARE-Gandhian Young Technological Innovation Award Grant (SITARE-GYTI)",
+    "tags": ["GYTI", "Innovation", "SITARE", "Student", "Translational Research"],
+    "details": "Implemented by BIRAC to fund 15 innovative postgraduate and doctoral student projects annually with commercial potential to develop biotech products/technologies and foster biotech startups.",
+    "benefits": [
+      "Grant-in-aid up to ₹15,00,000/- per project for up to 24 months, released in milestone-based installments of up to ₹5,00,000/-.",
+      "Technical, IP, legal, regulatory, business, and fundraising mentorship from BIRAC and SITARE Partners."
+    ],
+    "eligibility": [
+      "Indian student pursuing a Ph.D. or Master's degree in any discipline with a valid Institution/University ID.",
+      "Project must involve translational research with commercial startup potential in biotech/allied domains.",
+      "Can be availed only once by a student."
+    ],
+    "exclusions": ["Grantees cannot draw manpower salary costs while still pursuing their degree program; grant is non-transferable."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Log on to www.birac.nic.in during the annual Call for Proposals (typically August/September).",
+      "Step 2: Register/Log in, navigate to Programmes -> SITARE-GYTI, and submit the online proposal.",
+      "Step 3: Shortlisted candidates undergo technical review and present before an Expert Panel."
+    ],
+    "documents_required": [
+      "Valid Institution/University ID",
+      "No Objection Certificate (NoC) in prescribed format",
+      "PAN Card",
+      "Educational qualification certificates",
+      "Detailed translational research proposal/report"
+    ]
+  },
+  {
+    "id": "scheme_020",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "National Award For Senior Citizens (Vayoshreshtha Samman): Creative Art",
+    "tags": ["Art", "Award", "Senior Citizen", "Social Welfare"],
+    "details": "Conferred annually on 1st October (International Day of Older Persons) to eminent senior citizens of national or international acclaim who remain active in literature, theatre, cinema, music, dance, painting, sculpture, or photography.",
+    "benefits": [
+      "Citation, Memento, and Cash award of ₹2,50,000/-.",
+      "Conferred by the President or Prime Minister of India in New Delhi; travel and accommodation covered for awardee and one companion (Joint Secretary TA/DA entitlement)."
+    ],
+    "eligibility": [
+      "Senior citizen with national/international acclaim and exemplary contribution in Creative Art infused with contemporary social messages.",
+      "Must continue to be active in their field well into old age.",
+      "Must be nominated in writing by an authorized agency/individual (Ministries, State Govts, Padma/National awardees, NCSrC members, Apex Chambers)."
+    ],
+    "exclusions": ["Self-nominations are not considered."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Authorized nominating agency/individual registers on the National Awards Portal.",
+      "Step 2: Log in, select 'Vayoshreshtha Samman - National Awards for Senior Citizens', fill in nominee details, and submit."
+    ],
+    "documents_required": [
+      "Aadhaar Card & Photograph",
+      "Bio-Data, Proof of Age, and Proof of Address",
+      "Educational Qualification & Professional Experience proofs",
+      "Details of artistic work done in the last 3 years and past awards/honors"
+    ]
+  },
+  {
+    "id": "scheme_021",
+    "ministry_or_state": "Ministry of Commerce and Industry",
+    "scheme_name": "NPC Students Internship Program",
+    "tags": ["DPIIT", "Industry", "Internship", "Postgraduation", "Student"],
+    "details": "Offered by the National Productivity Council (NPC) under DPIIT to provide 2-month hands-on internship training starting in the first week of June in Industrial Engineering, Environment, Energy, Agribusiness, Economics, IT, and Industry 4.0.",
+    "benefits": [
+      "Internship completion certificate upon submission of full project report.",
+      "Workspace with internet facility at NPC (interns must bring their own laptops)."
+    ],
+    "eligibility": [
+      "Citizen of India pursuing graduation or post-graduation studies.",
+      "Must not have applied for the NPC internship earlier in the current financial year.",
+      "IT interns must possess specific communication, graphic design, or programming/analytics skills."
+    ],
+    "exclusions": ["Unpaid internship: No stipend, boarding, lodging, or transportation allowance is provided."],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Submit filled application form specifying desired duration and self-attested documents to the candidate's college/institution.",
+      "Step 2: The college/institution forwards the application to Director (HRM), National Productivity Council, New Delhi - 110003."
+    ],
+    "documents_required": [
+      "Prescribed Application Form",
+      "Curriculum Vitae (CV)",
+      "No Objection Certificate (NOC) from Supervisor/HoD/Principal",
+      "Project/assignment report (at internship completion)"
+    ]
+  },
+  {
+    "id": "scheme_022",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "Centrally Sponsored Scheme of Upgradation of Merit of Scheduled Caste Students",
+    "tags": ["Education", "Merit", "Scholarship", "School", "Student"],
+    "details": "Provides remedial and special coaching to Scheduled Caste students in Classes IX to XII in State-selected residential and non-residential schools to prepare them for competitive entrance exams in technical and professional courses.",
+    "benefits": [
+      "Package grant of ₹25,000/- per student per year: ₹15,000/- for student expenses (₹9,000/- boarding/lodging for residential students, ₹3,000/- pocket money, ₹3,000/- books/stationery) and ₹10,000/- for Principal/expert honorarium.",
+      "Additional monthly allowances for SC students with disabilities (₹100–₹200/month for reader, transport, escort, or extra coaching)."
+    ],
+    "eligibility": [
+      "Scheduled Caste student studying in Classes IX to XII (lateral entry in Class X/XI allowed for high performers) in State-selected schools.",
+      "From selected Educationally Backward Districts with high SC population.",
+      "50:50 gender allocation ratio and at least 3% representation for disabled SC students."
+    ],
+    "exclusions": [],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: State Governments identify eligible Educationally Backward Districts and schools with adequate facilities.",
+      "Step 2: States conduct transparent merit-based student selection and enroll beneficiaries into the Aadhaar-integrated DBT database."
+    ],
+    "documents_required": [
+      "Caste Certificate",
+      "Academic Records of Previous Classes",
+      "School Enrollment Certificate",
+      "Identity Proof & Address Proof",
+      "Disability Certificate (if applicable)"
+    ]
+  },
+  {
+    "id": "scheme_023",
+    "ministry_or_state": "Ministry of Science and Technology",
+    "scheme_name": "SERB Research Scientist Scheme (SRS)",
+    "tags": ["Faculty", "Fellowship", "INSPIRE", "Ramanujan", "Research Scientist", "SERB"],
+    "details": "Provides a 2-year (extendable by 1 year) research sustainment platform for INSPIRE Faculty and Ramanujan Fellows who have completed their 5-year tenure without securing a regular academic/research position.",
+    "benefits": [
+      "Consolidated emolument of ₹1,20,000/- per month (all-inclusive).",
+      "Research grant of ₹7,00,000/- per annum (for minor equipment, consumables, travel, contingencies).",
+      "Institutional overhead of ₹1,00,000/- per annum."
+    ],
+    "eligibility": [
+      "Must have completed or be nearing completion of the 5-year tenure under DST INSPIRE Faculty or SERB Ramanujan Fellowship.",
+      "Upper age limit: 40 years at the time of application.",
+      "Tenable only in recognized Indian academic/R&D institutions (excluding the department/institution where the candidate earned their Ph.D./M.S./M.D.).",
+      "Can be availed only once in a career."
+    ],
+    "exclusions": ["Cannot hold any concurrent fellowship/project from Govt or non-Govt sources; no manpower hiring allowed under the grant."],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Download Annexure-I from www.serb.gov.in within 6 months before or after completion of regular INSPIRE/Ramanujan tenure.",
+      "Step 2: Send 3 double-sided printed copies to Dr. Harish Kumar, Scientist F, SERB, Technology Bhawan, New Mehrauli Road, New Delhi-110016.",
+      "Step 3: Email a complete softcopy to harishkumar@nic.in with the subject superscribed with the scientific discipline."
+    ],
+    "documents_required": [
+      "Passport-size photograph & Bio-data",
+      "Age Proof & Qualification Certificates",
+      "INSPIRE Faculty / Ramanujan Fellow Award Letter",
+      "Undertaking Certificate by applicant",
+      "Endorsement Certificate from Host Institute"
+    ]
+  },
+  {
+    "id": "scheme_024",
+    "ministry_or_state": "Ministry of Agriculture and Farmers Welfare",
+    "scheme_name": "CIFE - Institutional Fellowship",
+    "tags": ["CIFE", "Fellowship", "Institutional"],
+    "details": "Fellowships (ICAR JRF/SRF and Institutional Fellowships) offered by ICAR-Central Institute of Fisheries Education (Deemed University) for 2-year M.F.Sc. and 3-year Ph.D. programs across 11 fisheries science disciplines.",
+    "benefits": [
+      "ICAR JRF (M.F.Sc.): ₹5,760/- per month for 2 years + ₹6,000/- per annum contingent grant.",
+      "ICAR SRF (Ph.D.): ₹7,000/- per month (Years 1–2) and ₹5,600/- per month (Year 3) + ₹10,000/- per annum contingent grant.",
+      "Institutional Fellowship: ₹5,040/- per month for M.F.Sc. (2 years) and ₹7,000/- per month for Ph.D. (3 years) with ₹6,000/- and ₹10,000/- annual contingent grants respectively."
+    ],
+    "eligibility": [
+      "M.F.Sc.: 10+2+4 Bachelor's degree in concerned field with minimum 60% marks or 6.50/10 OGPA (55% or 6.00/10 OGPA for SC/ST). For ICAR JRF, M.F.Sc. must be pursued at a different university than the Bachelor's degree.",
+      "Ph.D.: B.F.Sc. & M.F.Sc. (4+2 yrs) with minimum 7.5/10 OGPA for General/OBC (7.0/10 for SC/ST), or D.F.Sc./sponsored candidates with 2 years fisheries development experience."
+    ],
+    "exclusions": ["No change of subject is permitted for ICAR JRF."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Apply online via the NTA-ICAR examination portal (https://exams.nta.nic.in/icar/).",
+      "Step 2: Appear for the national-level entrance exam (and interview for Ph.D.). Foreign nationals are exempted from written tests/interviews and selected via bio-data scrutiny."
+    ],
+    "documents_required": [
+      "Scanned Photograph",
+      "Scanned Signature",
+      "Scanned Thumb Impression",
+      "Academic transcripts/certificates (verified during counselling/admission)"
+    ]
+  },
+  {
+    "id": "scheme_025",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "Scheme For Residential Education For Students in High Schools in Targeted Areas (SHRESHTA): Mode 1",
+    "tags": ["Education", "Scholarship", "School", "Student", "Tuition"],
+    "details": "Launched by DoSJE (2023-24 to 2025-26) to provide quality residential education in top CBSE private schools to meritorious Scheduled Caste students entering Classes 9 and 11, including bridge courses.",
+    "benefits": [
+      "Full school and hostel/mess fee coverage up to: Class 9: ₹1,00,000/yr; Class 10: ₹1,10,000/yr; Class 11: ₹1,25,000/yr; Class 12: ₹1,35,000/yr.",
+      "Bridge course support up to 10% of annual fee for up to 3 months.",
+      "Automatic progression up to Class 12 upon passing annual exams."
+    ],
+    "eligibility": [
+      "Student belonging to Scheduled Caste community studying in a recognized school.",
+      "Annual parental income not exceeding ₹2,50,000/-.",
+      "Passed Class 8 (for Class 9 admission) or Class 10 (for Class 11 admission) in the preceding academic year.",
+      "Must qualify in the National Entrance Test for SHRESHTA (NETS) conducted by NTA."
+    ],
+    "exclusions": ["Students covered under the Pre-Matric Scholarship Scheme of the Department."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register and apply for NETS on the official NTA portal.",
+      "Step 2: Appear for the entrance test and check merit results.",
+      "Step 3: Participate in NIC web counselling to select preferred CBSE residential schools.",
+      "Step 4: Confirm allotment and report to the assigned SHRESHTA school."
+    ],
+    "documents_required": [
+      "Caste Certificate",
+      "Income Certificate",
+      "Previous Class Mark Sheet",
+      "School Leaving / Transfer Certificate",
+      "NETS Score Card & Admission Confirmation (at admission)"
+    ]
+  },
+  {
+    "id": "scheme_026",
+    "ministry_or_state": "Ministry of Home Affairs",
+    "scheme_name": "Security Related Expenditure (Relief and Rehabilitation) - SRE (R&R)",
+    "tags": ["Migrant", "Rehabilitation", "Reimbursement", "Relief", "Shelter"],
+    "details": "100% Centrally funded reimbursement scheme supporting the relief, cash assistance, rations, housing, employment, and rehabilitation of Kashmiri and Jammu migrants, cross-border firing victims, and West Pakistani Refugees.",
+    "benefits": [
+      "Cash relief: ₹3,250/person/month (max ₹13,000/family/month) for Kashmiri/Jammu migrants in J&K and Delhi/NCR; ₹2,500/person/month (max ₹10,000/family/month) in hilly areas of Jammu division.",
+      "Dry rations (Atta, Rice, Sugar/Kerosene) and fodder allowance (₹300/cattle/month in hilly areas).",
+      "Ex-gratia compensation: ₹5,00,000/- for NoK of civilians/security personnel killed in militancy or >50% disability due to cross-border firing; up to ₹10,00,000/- for property loss; ₹50,000/- per milch animal.",
+      "₹5,50,000/- per family for 5,764 West Pakistani Refugee families; transit accommodations and job support."
+    ],
+    "eligibility": ["Registered Kashmiri or Jammu migrant, victim/NoK of militancy or cross-border firing, surrendered militant, or eligible West Pakistani Refugee."],
+    "exclusions": [],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: State Government submits reimbursement claims in prescribed proforma certified by an officer not below Additional Secretary.",
+      "Step 2: MHA releases 60% upfront and 40% post-audit (or 100% reimbursement where DBT is utilized)."
+    ],
+    "documents_required": ["Aadhaar Number", "Domicile / Migrant Registration Certificate", "Details of Aadhaar-linked Bank Account"]
+  },
+  {
+    "id": "scheme_027",
+    "ministry_or_state": "Ministry of Steel",
+    "scheme_name": "Production Linked Incentive (PLI) Scheme (PLI 1.2) for Specialty Steel",
+    "tags": ["Business", "Company", "PLI", "Specialty Steel"],
+    "details": "Promotes domestic end-to-end manufacturing of notified specialty steel grades by providing financial incentives on incremental production and sales over a 5-year period starting FY 2025-26 (Base Year: FY 2024-25).",
+    "benefits": [
+      "Financial incentives on incremental sales of manufactured specialty steel for up to 5 years starting FY 2025-26.",
+      "Supports capacity addition (new units) and capacity augmentation (existing units)."
+    ],
+    "eligibility": [
+      "Company registered in India under the Companies Act, 2013 manufacturing identified specialty steel grades (melted and poured within India; max 20% third-party value addition).",
+      "Net worth (including group companies) must be at least 30% of total committed investment.",
+      "Must meet minimum threshold values for incremental production, capacity, and investment (at least 80% of committed investment achieved at claim time).",
+      "Must not be classified as NPA, wilful defaulter, fraud, or undergoing NCLT insolvency."
+    ],
+    "exclusions": ["Projects already receiving incentives under earlier rounds of the Specialty Steel PLI Scheme.", "Same investment/sales cannot be claimed under multiple PLI schemes."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Access the official PLI portal within 30 days of scheme launch and register using Company Name, CIN, and Incorporation Date.",
+      "Step 2: Provide authorized signatory details and verify registration.",
+      "Step 3: Log in using CIN and password to submit the detailed application and investment commitments."
+    ],
+    "documents_required": [
+      "Certificate of Incorporation & CIN details",
+      "Audited financial statements of preceding FY & Net Worth Certificate",
+      "Board Resolution / Authorization letter for signatory",
+      "Detailed Project Report (DPR) & End-user certificate",
+      "Product sub-category details (Annexure-I)",
+      "Declaration of non-NPA, non-fraud, non-wilful defaulter, and no NCLT insolvency"
+    ]
+  },
+  {
+    "id": "scheme_028",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "Samarth - Respite Care Scheme",
+    "tags": ["Abandoned", "Group Home", "Orphan", "Person With Disability", "Respite And Residential Care"],
+    "details": "Implemented by the National Trust under DEPwD to provide respite and residential group home care for orphans, abandoned PwDs, families in crisis, and PwDs from BPL/LIG families.",
+    "benefits": [
+      "Group home facilities across all age groups with medical care, hygienic lodging, and therapeutic aids.",
+      "Age-specific vocational/pre-vocational training and schooling assistance.",
+      "Dedicated staffing (Special Educators, Physiotherapist/Occupational Therapist, Caregivers, Ayas, Cook) and regular developmental assessments.",
+      "Linkage to Gharaunda scheme after age 18 (if staying >5 years) and Niramaya health insurance."
+    ],
+    "eligibility": [
+      "Person with at least one disability covered under the National Trust Act, 1999: Autism, Cerebral Palsy, Mental Retardation, or Multiple Disabilities.",
+      "Orphaned, abandoned, from a family in crisis, or belonging to BPL/LIG categories."
+    ],
+    "exclusions": ["PwD must not be simultaneously enrolled under Disha, Vikaas, or Gharaunda schemes."],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Visit a Registered Organisation (RO) Samarth Centre with the PwD and required documents.",
+      "Step 2: Undergo an Individual PwD Assessment Test by a therapist/counsellor.",
+      "Step 3: For orphans/abandoned/crisis cases, RO obtains district official certification (automatic BPL inclusion); others undergo LIG/BPL verification.",
+      "Step 4: Submit Enrolment Form, receive Enrolment ID card and starter kit, and enroll in Niramaya health insurance."
+    ],
+    "documents_required": [
+      "Enrolment Form (specifying intended duration of stay)",
+      "Birth Certificate / DOB proof of PwD",
+      "Disability Certificate",
+      "BPL or Income Certificate of Parents/Guardian (or District Official certificate for orphans/abandoned)",
+      "ID proof of parent/guardian & Guardianship Declaration (<18 yrs) or Legal Guardian (LG) certificate (>18 yrs)"
+    ]
+  },
+  {
+    "id": "scheme_029",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "Information-Monitoring, Evaluation, and Social Audit (I-MESA): Social Audit",
+    "tags": ["Audit", "Evaluation", "Grievance", "Implementation", "Monitoring"],
+    "details": "Facilitated by the National Resource Cell for Social Audits (NISD) through State Social Audit Units (SAUs) to examine ground-level scheme implementation with community participation.",
+    "benefits": [
+      "Identifies implementation gaps, promotes stakeholder dialogue, and ensures transparency and timely grievance redressal.",
+      "Administrative funding released to SAUs via NISD (50% upon calendar submission, 50% post-audit and analytical report)."
+    ],
+    "eligibility": [
+      "Resource persons/teams must have 2–3 years of experience working with a Social Audit Unit and facilitating non-MGNREGA social audits.",
+      "Team Coordinator should preferably hold a 30-day certificate in social accountability/audit.",
+      "Team must ensure SC, OBC, and PwD representation and preferably comprise 50% women."
+    ],
+    "exclusions": [],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: DoSJE notifies SAUs of audit protocols and targets; SAU forms the Social Justice Cell and finalizes the audit calendar.",
+      "Step 2: Implementing agencies provide records 15 days prior; Orientation Meeting held 15 days before field verification.",
+      "Step 3: Social Audit team verifies records, infrastructure, and beneficiaries to draft an evidence-backed report in the local language.",
+      "Step 4: Conduct Beneficiary/Gram Sabha validation and District Social Justice Assembly.",
+      "Step 5: Departments submit Action Taken Reports (ATR) within 15 days and upload to MIS within 30 days."
+    ],
+    "documents_required": [
+      "Financial expenditure and beneficiary records (from Implementing Agency)",
+      "Testimonies, photos, videos, and Social Audit Calendar",
+      "Validated Social Audit Reports, Annual Analytical Report, and Action Taken Report (ATR)"
+    ]
+  },
+  {
+    "id": "scheme_030",
+    "ministry_or_state": "Ministry of Defence",
+    "scheme_name": "RMEWF - Financial Assistance For Ex-Servicemen In Penury",
+    "tags": ["Ex-Servicemen", "Extreme Poor", "Financial Assistance", "Non-Pensioner Ex-Servicemen", "Penury"],
+    "details": "Provides an annual penury grant to destitute non-pensioner Ex-Servicemen (up to Havildar/equivalent rank) and their widows living in extreme poverty.",
+    "benefits": [
+      "Financial assistance calculated at ₹4,000/- per month, paid annually via ECS.",
+      "Non-transferable; ceases upon death of beneficiary (widow may apply afresh regardless of age if ESM was already receiving the grant)."
+    ],
+    "eligibility": [
+      "Non-pensioner Ex-Serviceman (rank up to Havildar or Navy/Air Force equivalent) or his widow.",
+      "Must be at least 65 years of age as of 1st April of the applying financial year (waived for widows of deceased grant recipients).",
+      "Must have no income/pension or financial assistance from State Govt or other sources."
+    ],
+    "exclusions": ["Ex-Servicemen receiving a pension."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Apply online on the Kendriya Sainik Board (KSB) portal (https://ksb.gov.in/) between 1st April and 1st March.",
+      "Step 2: Upload scanned supporting documents; ZSWO verifies penury status and recommends the application.",
+      "Step 3: KSB Secretariat scrutinizes, approves quarterly, and disburses payment via ECS.",
+      "Step 4: For renewal in subsequent years, submit a ZSWO-countersigned Life Certificate online between 1st December and 31st March."
+    ],
+    "documents_required": [
+      "Complete sequential Service Document / Discharge Book (alterations authenticated by DSWO)",
+      "Age proof (if DOB is missing in Discharge Book)",
+      "ESM / Widow Identity Card issued by Zonal Sainik Board",
+      "First page of Bank Passbook and cancelled cheque",
+      "Copy of Aadhaar Card",
+      "Certificate of Penury signed and stamped by Sarpanch / Patwari / BDO"
+    ]
+  },
+  {
+    "id": "scheme_031",
+    "ministry_or_state": "Ministry of Minority Affairs",
+    "scheme_name": "Virasat Loan Scheme of NMDFC",
+    "tags": ["Virasat Loan Scheme Of NMDFC", "Artisan", "Loan", "Minorities"],
+    "details": "Implemented by National Minorities Development & Finance Corporation (NMDFC) through State Channelizing Agencies and Partner Banks to provide concessional working and fixed capital loans to minority artisans.",
+    "benefits": [
+      "Term loan up to ₹10.00 lakh under Credit Line-1 and Credit Line-2 for equipment, tools, machinery, and raw materials.",
+      "Concessional simple interest: 5% p.a. under Credit Line-1; 6% p.a. for male artisans under Credit Line-2; 1% additional interest concession for female artisans under both lines."
+    ],
+    "eligibility": [
+      "Indian citizen belonging to Muslim, Christian, Sikh, Buddhist, Parsi, or Jain communities.",
+      "Artisan/craftsperson engaged in traditional occupations (handloom, handicraft, metalwork, leatherwork, embroidery, pottery, etc.) with basic skill certification.",
+      "Annual family income limit: Up to ₹3.00 lakh (Credit Line-1) and up to ₹8.00 lakh (Credit Line-2)."
+    ],
+    "exclusions": ["Non-minority applicants, applicants exceeding income ceilings, or beneficiaries of similar artisan financing schemes."],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Contact the nominated State Channelizing Agency (SCA) or Partner Bank (Canara Bank / Punjab Grameen Bank).",
+      "Step 2: Submit the filled artisan loan application form with supplier quotations and supporting documents."
+    ],
+    "documents_required": [
+      "Filled Application Form & Recent Photograph",
+      "Proof of Minority Status & Income Certificate",
+      "Identity Proof (Aadhaar/PAN) & Residence Proof",
+      "Artisan ID Card or Skill Certificate from local cooperative/panchayat",
+      "Project Proposal/Requirement List & Supplier Quotations",
+      "Aadhaar-linked Bank Passbook, No Dues Certificate, and Non-Benefit Affidavit"
+    ]
+  },
+  {
+    "id": "scheme_032",
+    "ministry_or_state": "Ministry of Agriculture and Farmers Welfare",
+    "scheme_name": "Agri-Clinics And Agri-Business Centres Scheme (AC&ABC)",
+    "tags": ["Agriculture", "Business", "Employment", "Entrepreneur", "Student", "Training"],
+    "details": "Launched in 2002 (with NABARD as subsidy channelizing agency) to create self-employment for agriculture/allied graduates and diploma holders by providing startup training, loans, and back-end composite subsidies for setting up Agri-Clinics and Agri-Business Centres.",
+    "benefits": [
+      "Full financial support for startup training and handholding.",
+      "Provision of venture loans coupled with a credit-linked back-end composite subsidy."
+    ],
+    "eligibility": [
+      "Applicant aged 18 to 60 years.",
+      "Graduates/Diploma holders (min 50% marks)/PG Diploma holders in Agriculture or allied subjects (Horticulture, Sericulture, Veterinary, Forestry, Dairy, Poultry, Fisheries), Biological Science graduates with PG in agri-allied subjects, or Intermediate (+2) in agriculture with at least 55% marks."
+    ],
+    "exclusions": ["Retired employees receiving pensionary benefits are not eligible for subsidy (though they may undergo training and establish self-financed projects)."],
+    "application_mode": ["Online", "Offline"],
+    "application_process": [
+      "Step 1: Apply for AC&ABC startup training through nodal training institutes.",
+      "Step 2: Upon training completion, submit a viable agri-venture project proposal to a bank for loan sanction and NABARD subsidy release."
+    ],
+    "documents_required": [
+      "Educational qualification certificates and marksheets",
+      "Age and identity proof",
+      "AC&ABC training completion certificate",
+      "Detailed Agri-Clinic / Agri-Business project report"
+    ]
+  },
+  {
+    "id": "scheme_033",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "Venture Capital Fund for Scheduled Castes (VCF-SC)",
+    "tags": ["Capital", "Entrepreneur", "Finance", "Investment", "Startup", "Technology"],
+    "details": "Launched by the Ministry of Social Justice and Empowerment (managed by IFCI Venture Capital Funds Limited) to promote entrepreneurship among the Scheduled Caste population by providing concessional finance for innovation and growth technologies.",
+    "benefits": [
+      "Financial assistance from ₹10,00,000/- to ₹15,00,00,000/- (up to 2x current net worth of the company) for a tenure of up to 10 years.",
+      "Debt/convertible instruments at 4% p.a. interest (3.75% p.a. for SC women and disabled entrepreneurs) with up to 36 months principal moratorium.",
+      "Equity investment targeting an exit return of 8% p.a. or valuation (whichever is higher).",
+      "Working capital gap funding up to 20% of total assistance; TBI innovative ideas eligible for up to ₹10,00,000/year for 3 years.",
+      "Covers 75% of project cost for assistance up to ₹5 crore, and up to 50% for assistance above ₹5 crore."
+    ],
+    "eligibility": [
+      "Companies in manufacturing, services, or allied sectors with at least 51% shareholding and management control by SC entrepreneurs (for at least 6 months for assistance up to ₹50 lakh; 12 months for assistance above ₹50 lakh), or eligible successor entities.",
+      "New companies with at least 51% SC shareholding working on technology-oriented innovative projects supported by recognized incubators, holding patents/copyrights, or sanctioned by GoI departments."
+    ],
+    "exclusions": ["Entrepreneurs from ST, OBC, or General categories.", "Proprietary firms, partnerships, OPCs, or LLPs are not eligible for direct financing (must incorporate as a company)."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register on the official VCF-SC online portal and verify email/mobile via OTP.",
+      "Step 2: Log in, fill out the online application form, upload mandatory documents, and submit (valid for 6 months).",
+      "Step 3: Undergo Screening Committee review, IFCI site due diligence, and Investment Committee sanction.",
+      "Step 4: Accept Letter of Intent (LOI), complete property valuation/title search, execute legal documents in Delhi, and receive tranche-wise disbursement."
+    ],
+    "documents_required": [
+      "SC Caste Certificate",
+      "Detailed Project Report (DPR)",
+      "Certificate/Proof from Incubation Center or Corporate (for TBI-supported projects)",
+      "Patent/Copyright documents in the name of the SC entrepreneur (if non-incubated)",
+      "Government Sanction Letter (if applicable)"
+    ]
+  },
+  {
+    "id": "scheme_034",
+    "ministry_or_state": "Ministry of Defence",
+    "scheme_name": "Financial Assistance as Interest Subsidy on Home Loan",
+    "tags": ["Disabled", "Ex-servicemen", "Housing", "Loan"],
+    "details": "Launched by the Kendriya Sainik Board (KSB), Department of Ex-Servicemen Welfare, to reimburse 50% of the interest on home loans up to ₹1,00,000/- for war-bereaved families, war-disabled personnel, and attributable peacetime casualties across all ranks.",
+    "benefits": [
+      "Reimbursement of 50% of the interest charged on a home loan up to a loan ceiling of ₹1,00,000/-.",
+      "Payable for a maximum period of 5 years or until loan repayment is completed, whichever is earlier."
+    ],
+    "eligibility": [
+      "War widow, war-bereaved family member, war-disabled personnel, or attributable peacetime casualty (all ranks).",
+      "Home loan must be availed from a Bank, Govt/PSU, LIC, GIC, or HUDCO."
+    ],
+    "exclusions": [],
+    "application_mode": ["Online", "Offline"],
+    "application_process": [
+      "Step 1: Register and log in on the Kendriya Sainik Board Secretariat (KSBS) portal.",
+      "Step 2: Fill in the 'New Application' form, upload documents, click 'Save & Forward', and print the form.",
+      "Step 3: Submit the printed application and supporting documents to the District Sainik Board (DSB) for verification and forwarding to KSB."
+    ],
+    "documents_required": [
+      "Attested copy of Ex-Servicemen Identity Card and Discharge Book",
+      "Certificate from Bank/LIC/GIC/HUDCO confirming no change in repayment schedule and regular loan repayment",
+      "Interest paid statement for the claim period",
+      "Photograph, Caste Certificate, Residential Certificate, and Bank Passbook"
+    ]
+  },
+  {
+    "id": "scheme_035",
+    "ministry_or_state": "Ministry of Electronics and Information Technology",
+    "scheme_name": "Visvesvaraya PhD Scheme for Electronics and IT: Young Faculty Research Fellowships (YFRF)",
+    "tags": ["Electronics And IT", "Fellowship", "Research", "Visvesvaraya PhD", "Young Faculty"],
+    "details": "Implemented by Digital India Corporation (DIC) under MeitY to promote R&D in Electronics System Design & Manufacturing (ESDM) and IT/ITES by supporting 50 young regular faculty members.",
+    "benefits": [
+      "Research Fellowship of ₹20,000/- per month in addition to regular salary.",
+      "Research Contingency Grant of ₹5,00,000/- per year for minor equipment, consumables, and domestic travel.",
+      "Initial tenure of 2 years, extendable up to 5 years based on annual performance review."
+    ],
+    "eligibility": [
+      "Indian citizen holding a regular faculty position at an eligible institution and engaged in research.",
+      "Ph.D. degree from a recognized university with first-class academic record throughout.",
+      "Upper age limit: 40 years on the date of submission; can be availed only once in a career."
+    ],
+    "exclusions": ["Applicants receiving any other fellowship from Government or Non-Government sources; fellowship is non-transferable."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Eligible institutions submit up to 3 nominations per round against an active Call for Proposals on https://phd.dic.gov.in.",
+      "Step 2: PhD Cell, DIC evaluates nominations through expert review and awards the fellowship."
+    ],
+    "documents_required": ["Institutional nomination proposal defining objectives, outcomes, and deliverables (submitted via host institution on portal)"]
+  },
+  {
+    "id": "scheme_036",
+    "ministry_or_state": "Ministry of Electronics and Information Technology",
+    "scheme_name": "Visvesvaraya PhD Scheme for Electronics and IT: Part Time PhD Candidates",
+    "tags": ["Electronics And IT", "Part Time PhD", "Research", "Visvesvaraya PhD"],
+    "details": "Implemented by Digital India Corporation (DIC) under MeitY to generate 150 Part-Time PhDs over 5 years in ESDM and IT/ITES sectors for working professionals.",
+    "benefits": [
+      "One-time financial incentive of ₹3,00,000/- upon successful completion of the Ph.D. degree and submission of completion documents through the institution."
+    ],
+    "eligibility": ["Working professionals at reputed organizations enrolled in Part-Time Ph.D. seats allotted to eligible institutions by PhD Cell, DIC."],
+    "exclusions": ["Candidates availing any Ph.D. fellowship/scholarship from any other Central or State Government scheme."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Eligible institutions submit proposals for Part-Time Ph.D. seat allocation on https://phd.dic.gov.in.",
+      "Step 2: Interested working professionals apply directly to allotted institutions for admission and enrolment."
+    ],
+    "documents_required": [
+      "Admission and employment documents as prescribed by the host institution",
+      "Ph.D. degree completion documents (for claiming the one-time incentive)"
+    ]
+  },
+  {
+    "id": "scheme_037",
+    "ministry_or_state": "Ministry of Electronics and Information Technology",
+    "scheme_name": "Visvesvaraya PhD Scheme for Electronics and IT: Full Time PhD Candidates",
+    "tags": ["Electronics And IT", "Fellowship", "Full Time PhD", "Visvesvaraya PhD"],
+    "details": "Institutional scheme implemented by Digital India Corporation (DIC) supporting 1,000 Full-Time Ph.D. seats in ESDM and IT/ITES sectors.",
+    "benefits": [
+      "Fellowship of ₹38,750/- per month (Years 1–2) and ₹43,750/- per month (Years 3–5) for up to 5 years.",
+      "Reimbursement of Rent (RoR) at 24%, 16%, and 8% of fellowship for X, Y, and Z cities respectively.",
+      "Research Contingency Grant of ₹1,20,000/- per year and Institutional Overheads of ₹25,000/- per year.",
+      "International Conference support up to ₹1.50 lakh (from 3rd year) and 6-month 'Visit to Labs Abroad' support for 250 selected scholars (₹1.50 lakh/month fellowship + up to ₹1.50 lakh travel/visa)."
+    ],
+    "eligibility": ["New Ph.D. scholars enrolled on scheme-allotted seats at eligible institutions during the scheme period."],
+    "exclusions": ["Candidates receiving Ph.D. financial support from any other Central/State Government scheme; transfer from existing scholarship schemes is not permitted."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Institutions apply for seat allotment on https://phd.dic.gov.in.",
+      "Step 2: Candidates apply for Ph.D. admission directly through the allotted host institutions."
+    ],
+    "documents_required": ["Academic and enrolment documents as specified by the allotted host institution"]
+  },
+  {
+    "id": "scheme_038",
+    "ministry_or_state": "Ministry of Textiles",
+    "scheme_name": "Marketing Incentive under Handloom Marketing Assistance (NHDP)",
+    "tags": ["Handloom", "Incentive", "Marketing", "Textile", "Weaver"],
+    "details": "Implemented by the Office of Development Commissioner (Handlooms) to promote domestic and export marketing channels by providing a 10% incentive on average handloom sales over the last 3 years.",
+    "benefits": [
+      "Marketing Incentive at 10% of average sales turnover of handloom products over the last 3 years (50:50 sharing between Centre and State; 100% Central share for National Level Organizations).",
+      "Central share caps: Up to ₹1,00,00,000/- for State/National Level Organizations; up to ₹15,00,000/- for Primary Handloom Societies, Producer Companies, SHGs, and JLGs.",
+      "Shared equally (50:50) between the organization and member weavers via DBT for up to 3 years within a 5-year period."
+    ],
+    "eligibility": [
+      "Eligible handloom corporations, apex/primary cooperative societies, producer companies, SHGs, JLGs, and federations making final sales to consumers.",
+      "Products must carry the Handloom Mark or India Handloom Brand, and claims must be GST compliant."
+    ],
+    "exclusions": ["Agency-to-agency sales, sales to Government departments, barter transactions, or agencies receiving similar Central incentives."],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Compile 3-year GST-compliant sales/yarn purchase bills and submit claim in Annexure-B8 to the State Government (or directly to DC Handlooms for National Level Organizations).",
+      "Step 2: State Government verifies claims, obtains State Level Project Committee recommendation, and forwards to DC (Handlooms).",
+      "Step 3: Central share is released to the State Nodal Agency, which transfers funds via DBT within 7 days."
+    ],
+    "documents_required": [
+      "GST-compliant sales bills/invoices and yarn purchase bills",
+      "3-year average sales turnover statement and final consumer sale proof",
+      "Handloom Mark / India Handloom Brand usage documentation",
+      "Annexures B8, B9, B10, SLPC recommendation, State sanction order, and Utilization Certificate"
+    ]
+  },
+  {
+    "id": "scheme_039",
+    "ministry_or_state": "Ministry of Education",
+    "scheme_name": "ICSSR Doctoral Fellowship",
+    "tags": ["Doctoral Fellowship", "ICSSR Fellowships", "PhD", "Research Scholars", "Social Science Research"],
+    "details": "Supports full-time Ph.D. scholars in social science disciplines to pursue socially relevant and policy-focused doctoral research.",
+    "benefits": [
+      "Monthly fellowship of ₹20,000/- per month and annual contingency grant of ₹20,000/- per annum for up to 2 years (initial 1-year award renewed for 2nd year).",
+      "Also includes 6-month short-term fellowships for scholars nearing submission and standalone contingency grants of ₹62,500/-."
+    ],
+    "eligibility": [
+      "Indian citizen enrolled as a full-time Ph.D. scholar in a social science discipline at a UGC-recognized university, INI, or ICSSR research institute with confirmed Ph.D. topic.",
+      "Minimum 55% marks in post-graduation (5% relaxation for SC/ST/OBC-NCL/PwD).",
+      "Upper age limit: Below 40 years (5-year relaxation for SC/ST/OBC-NCL/PwD)."
+    ],
+    "exclusions": [],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Visit www.icssr.org, navigate to Fellowships -> Doctoral Fellowship Scheme.",
+      "Step 2: Register/Log in, complete the online application form, upload documents, and submit."
+    ],
+    "documents_required": ["Documents specified in the active Call for Applications form on the ICSSR portal (academic transcripts, Ph.D. registration/topic confirmation, category certificate)"]
+  },
+  {
+    "id": "scheme_040",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "Green Business Scheme (NSFDC)",
+    "tags": ["Battery Electric Vehicle", "Compressed Air Vehicle", "Income Generation", "Loan", "Poly Houses", "Solar Energy Gadgets"],
+    "details": "Launched by NSFDC to provide concessional loans for climate-change mitigating and income-generating green activities such as e-rickshaws, solar energy gadgets, compressed air vehicles, and poly houses.",
+    "benefits": [
+      "Loans up to 90% of unit cost (10% promoter contribution): Up to ₹6.75 lakh at 2% interest (unit cost ≤₹7.5 lakh); up to ₹13.50 lakh at 3% interest (unit cost ₹7.5–₹15 lakh); up to ₹27.00 lakh at 4% interest (unit cost ₹15–₹30 lakh).",
+      "1% interest rebate for female beneficiaries.",
+      "Repayable in quarterly installments over up to 10 years, including a 6-month moratorium."
+    ],
+    "eligibility": ["Safai Karamcharis, Scavengers, and their dependents."],
+    "exclusions": [],
+    "application_mode": ["Online", "Offline"],
+    "application_process": [
+      "Step 1: Submit loan applications to District Offices of State Channelizing Agencies (SCAs), RRBs, or Nationalized Banks.",
+      "Step 2: Channelizing agencies scrutinize project viability and forward recommended proposals to NSFDC for sanction."
+    ],
+    "documents_required": [
+      "Aadhaar Card",
+      "Driving License (if applying for e-rickshaw/vehicle)",
+      "Bank Account Details",
+      "Caste Certificate, Income Certificate, and Domicile Certificate"
+    ]
+  },
+  {
+    "id": "scheme_041",
+    "ministry_or_state": "Ministry of Personnel, Public Grievances and Pensions",
+    "scheme_name": "Central Vigilance Commission (CVC) Internship Scheme",
+    "tags": ["Information Technology", "Internship", "Law", "Student", "Vigilance"],
+    "details": "Initiated in 2016 to engage Indian students in Law, IT, MBA, and Social Sciences for 1 to 2 months (between May and August) to assist with empirical analysis, briefing reports, and policy papers.",
+    "benefits": [
+      "Stipend of ₹10,000/- per month.",
+      "Working space and internet access at CVC (interns arrange own transport and accommodation).",
+      "Certificate of Internship upon satisfactory completion and evaluation of end-of-assignment report."
+    ],
+    "eligibility": ["Indian citizen who is a Graduate (awaiting final year results), Postgraduate, or Research Student at a reputed institution in India or abroad, preferably in Law, IT, MBA, or Social Sciences."],
+    "exclusions": [],
+    "application_mode": ["Online", "Offline"],
+    "application_process": [
+      "Step 1: Prepare application in the prescribed proforma with NOC and Statement of Purpose.",
+      "Step 2: Email the soft copy application to nitin.72@gov.in and furnish a Declaration of Secrecy before joining."
+    ],
+    "documents_required": [
+      "Prescribed Application Form",
+      "Letter of NOC from Present Institution",
+      "Statement of Purpose (SOP, max 200 words)",
+      "End-of-assignment report and presentation (at completion)"
+    ]
+  },
+  {
+    "id": "scheme_042",
+    "ministry_or_state": "Ministry of Textiles",
+    "scheme_name": "National Handicrafts Development Programme: Direct Benefit to Artisans in Indigent Circumstances",
+    "tags": ["Artisan", "Financial Assistance", "Handicraft", "Pension", "Senior Citizen", "Social Welfare"],
+    "details": "Supports award-winning elderly artisans in indigent circumstances through monthly allowances or lump sum grants disbursed via PFMS/DBT.",
+    "benefits": ["Financial assistance of up to ₹8,000/- per month in the form of a monthly allowance, lump sum grant, or both via PFMS/DBT."],
+    "eligibility": [
+      "Master craftsperson who has received a Shilp Guru Award, National Award, State Award, or Merit Certificate.",
+      "Aged 60 years or above (age relaxation applicable for artisans with disabilities).",
+      "Annual income not exceeding ₹1,00,000/- in the preceding financial year, and not receiving similar assistance elsewhere."
+    ],
+    "exclusions": [],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Print and fill the prescribed application form, attach self-attested documents, and submit to the Handicrafts Service Centre / Regional Office.",
+      "Step 2: Field officer conducts inspection within 30 days; Core Committee chaired by DC (Handicrafts) finalizes selection.",
+      "Step 3: Submit annual income certificate and 1st Class Magistrate affidavit each financial year for continued support."
+    ],
+    "documents_required": [
+      "Photograph and Proof of Age",
+      "Self-attested copy of Central/State Handicrafts Award Certificate",
+      "Income Certificate & Disability Certificate (if applicable)",
+      "Affidavit attested by a First-Class Magistrate in prescribed format"
+    ]
+  },
+  {
+    "id": "scheme_043",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "Top Class Education For Scheduled Caste Students",
+    "tags": ["Education", "Scheduled Caste", "Scholarship", "Student", "Tuition Fee"],
+    "details": "Provides comprehensive financial support to meritorious Scheduled Caste students pursuing full-time post-Class 12 courses in notified 'Top Class' institutions.",
+    "benefits": [
+      "Full tuition fee and non-refundable charges (capped at ₹2.00 LPA for private sector institutions and ₹3.72 LPA for private flying clubs).",
+      "Living expenses of ₹3,000/- per month and ₹5,000/- per annum for books and stationery.",
+      "One-time assistance up to ₹45,000/- for a computer/laptop with accessories."
+    ],
+    "eligibility": [
+      "Scheduled Caste student admitted to a full-time course beyond Class 12 in a notified institution.",
+      "Total annual family income from all sources must not exceed ₹8.00 lakh.",
+      "Maximum 2 siblings per family can avail of the scheme."
+    ],
+    "exclusions": ["More than 2 siblings in the same family."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register on the National Scholarships Portal (http://www.scholarships.gov.in/) to obtain Application ID.",
+      "Step 2: Log in, complete OTP verification and password reset, fill out the application form, upload documents, and submit."
+    ],
+    "documents_required": [
+      "Caste Certificate (issued by SDM/Tehsildar) & Income Certificate",
+      "Domicile Certificate & Aadhaar Number",
+      "Self-attested Degree/Marksheet of last qualifying exam & Current Year Fee Receipt",
+      "Bonafide Student Certificate & HoD Declaration Certificate",
+      "Bank Details and recent colour photograph"
+    ]
+  },
+  {
+    "id": "scheme_044",
+    "ministry_or_state": "Ministry of Science and Technology",
+    "scheme_name": "Hari Om Ashram Prerit Doctor Vikram Sarabhai Research Award",
+    "tags": ["Award", "Cash Prize", "Research", "Scientist"],
+    "details": "Biennial award administered by the Physical Research Laboratory (PRL) recognizing outstanding original research done in India by young Indian scientists in Space Sciences, Space Applications, Electronics, Informatics, Telematics, Automation, and Systems Analysis.",
+    "benefits": ["Cash prize of ₹50,000/- and a Medal."],
+    "eligibility": ["Indian citizen and scientist under 45 years of age with notable research contributions in the notified disciplines."],
+    "exclusions": [],
+    "application_mode": ["Online", "Offline"],
+    "application_process": [
+      "Step 1: Download the nomination form from the PRL website under 'Opportunities -> Awards Administered By PRL'.",
+      "Step 2: Complete the form, attach self-attested documents, and send via email to hoa@prl.res.in or by post to The Director, PRL, Navrangpura, Ahmedabad-380009."
+    ],
+    "documents_required": [
+      "Completed Nomination Form",
+      "Two-page summary of research career contributions and Impact Statement",
+      "Complete Publication List, List of Ten Best Publications, and e-reprints of Five Key Publications"
+    ]
+  },
+  {
+    "id": "scheme_045",
+    "ministry_or_state": "Ministry of Agriculture and Farmers Welfare",
+    "scheme_name": "RKVY Soil Health and Fertility - Soil Health Card (SHC)",
+    "tags": ["Farmer", "INM", "RKVY", "Soil Health", "Soil Testing"],
+    "details": "Issues Soil Health Cards to farmers across India assessing 12 soil parameters (N, P, K, S, Zn, Fe, Cu, Mn, Bo, pH, EC, OC) to provide crop-wise fertilizer and soil amendment recommendations.",
+    "benefits": ["Free/affordable soil sampling and testing (norm of ₹300/- per SHC) with customized nutrient and fertilizer recommendations to optimize input costs."],
+    "eligibility": ["Applicable to all farmers in India."],
+    "exclusions": [],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Approach the District/Block Agriculture Officer for soil testing.",
+      "Step 2: Field agent geo-tags the farm via mobile app and collects soil samples.",
+      "Step 3: Soil is tested in laboratories and the Soil Health Card is generated for download on the SHC portal or via SMS link."
+    ],
+    "documents_required": ["Farmer identity and land ownership/cultivation details (as required by respective State Agriculture Departments)"]
+  },
+  {
+    "id": "scheme_046",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "Centrally-Sponsored Scheme of Pre-Matric Scholarship for Scheduled Caste Students (Classes 9th & 10th)",
+    "tags": ["Person With Disability", "Pre Matric", "Scheduled Caste", "Scholarship", "Social Welfare", "Student"],
+    "details": "Provides financial assistance to regular, full-time Scheduled Caste students studying in Classes 9 and 10 in Government or recognized schools to prevent dropouts.",
+    "benefits": [
+      "Monthly scholarship (for 10 months): ₹225/month for Day Scholars; ₹525/month for Hostellers.",
+      "Annual Books & Ad-hoc Grant: ₹750/annum for Day Scholars; ₹1,000/annum for Hostellers.",
+      "Additional monthly allowances for SC PwD students in private unaided schools: ₹160/month (Reader, Transport, Escort, or Helper allowance) and ₹240/month (Coaching allowance for mentally ill/retarded students)."
+    ],
+    "eligibility": [
+      "Scheduled Caste student enrolled full-time in Class 9 or 10 in a Government or recognized school.",
+      "Annual parental/guardian income from all sources must not exceed ₹2.50 lakh."
+    ],
+    "exclusions": ["Students repeating a class are not eligible for the scholarship in that class for a second year."],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Submit completed State-prescribed application form to the Head of Institution/School by 30th November.",
+      "Step 2: Head of Institution scrutinizes and forwards applications to Block/District authorities for sanction."
+    ],
+    "documents_required": [
+      "Aadhaar Number & Passport-size signed photograph",
+      "Self-attested copies of previous examination certificates/marksheets",
+      "Caste Certificate issued by Revenue Officer (not below Tehsildar)",
+      "Income Certificate / Declaration issued by Tehsildar or employer"
+    ]
+  },
+  {
+    "id": "scheme_047",
+    "ministry_or_state": "Ministry of Minority Affairs",
+    "scheme_name": "Term Loan Scheme of NMDFC",
+    "tags": ["Term Loan Scheme Of NMDFC", "Loan", "Minorities", "Entrepreneur"],
+    "details": "Provides concessional term loans through State Channelizing Agencies (SCAs) and Partner Banks to individuals from notified minority communities for viable income-generating ventures.",
+    "benefits": [
+      "Loans up to ₹20 lakh under Credit Line-1 at 6% p.a. simple interest, and up to ₹30 lakh under Credit Line-2 at 8% p.a. simple interest.",
+      "2% interest concession extended to women beneficiaries under Credit Line-2."
+    ],
+    "eligibility": [
+      "Indian citizen aged 18+ belonging to Muslim, Christian, Sikh, Buddhist, Parsi, or Jain communities.",
+      "Annual family income limit: Up to ₹3.00 lakh (Credit Line-1) and up to ₹8.00 lakh (Credit Line-2).",
+      "No existing loan default under Central/State Government schemes."
+    ],
+    "exclusions": ["Non-minority applicants or those exceeding the respective Credit Line income limits."],
+    "application_mode": ["Offline"],
+    "application_process": ["Step 1: Obtain and submit the loan application form with business plan and quotations to the nominated State Channelizing Agency (SCA) or Partner Bank (Canara Bank / Punjab Grameen Bank)."],
+    "documents_required": [
+      "Duly filled Loan Application Form & Passport-size photographs",
+      "Minority Community Certificate & Income Certificate (Tehsildar/SDM)",
+      "Identity Proof (Aadhaar/PAN) & Residence Proof",
+      "Business Plan/Project Report & Machinery/Equipment Quotations",
+      "Aadhaar-linked Bank Passbook/Cancelled Cheque, No Dues Certificate, and Non-Availment Affidavit"
+    ]
+  },
+  {
+    "id": "scheme_048",
+    "ministry_or_state": "Ministry of Minority Affairs",
+    "scheme_name": "Micro Finance Scheme of NMDFC",
+    "tags": ["Micro Finance Scheme Of NMDFC", "SHG", "Minorities", "Loan", "Women Empowerment"],
+    "details": "Extends micro-credit to members of Self Help Groups (SHGs) or Thrift and Credit Groups (TCGs), predominantly minority women in remote villages and urban slums.",
+    "benefits": [
+      "Micro-credit up to ₹1.00 lakh per SHG member under Credit Line-1 (at 7% p.a. interest) and up to ₹1.50 lakh under Credit Line-2 (at 10% p.a. interest).",
+      "2% interest concession for women beneficiaries under Credit Line-2."
+    ],
+    "eligibility": [
+      "SHGs/TCGs with at least 75% members from notified minority communities (up to 25% may be from SC/ST/OBC/PwD weaker sections; minimum 60% minority in exceptional cases) and at least 6 months of thrift/credit history.",
+      "Annual family income per member: Up to ₹3.00 lakh (Credit Line-1) and up to ₹8.00 lakh (Credit Line-2)."
+    ],
+    "exclusions": ["Loan defaulters or individuals exceeding income ceilings."],
+    "application_mode": ["Offline"],
+    "application_process": ["Step 1: SHG passes a group resolution and submits the collective application through the State Channelizing Agency (SCA) or Partner Bank (Canara Bank / Punjab Grameen Bank)."],
+    "documents_required": [
+      "SHG Group Resolution & List of Members with Aadhaar numbers and photographs",
+      "Minority Status, Income, and Residence proofs for each member",
+      "SHG Aadhaar-linked Bank Account & individual passbooks",
+      "6-month thrift/credit records, Meeting Register, Savings/Loan Ledgers, and Business Activity Plan"
+    ]
+  },
+  {
+    "id": "scheme_049",
+    "ministry_or_state": "Ministry of Textiles",
+    "scheme_name": "Jute Diversification Scheme",
+    "tags": ["Artisan", "Employment", "Entrepreneur", "Equipment", "Incentive", "Subsidy", "Training"],
+    "details": "Implemented by the National Jute Board to establish Jute Resource-cum-Production Centres (JRPCs) offering basic, advanced, and design training alongside machinery subsidies.",
+    "benefits": [
+      "₹12,40,000/- for organizing 5 cycles of training (24 beneficiaries/cycle) plus ₹2,48,000/- (20%) agency incentive.",
+      "₹12,000/- for biometric attendance machine and internet connectivity.",
+      "Machinery subsidy of ₹9,00,000/- per centre/year to procure 72 machines (50% subsidy or max ₹12,500/- per machine) via DBT."
+    ],
+    "eligibility": [
+      "Registered Indian jute entrepreneur, manufacturer, exporter, NGO, cooperative, or PSU with at least 3 years of experience in jute diversified products and WSHG training.",
+      "Must own at least 250 sq.ft. office space and 500 sq.ft. centre space, and score at least 50 marks in evaluation.",
+      "At least 70% of trainees must be women (waived if converting centre into a manufacturing unit employing ≥50% trainees)."
+    ],
+    "exclusions": [],
+    "application_mode": ["Online", "Offline"],
+    "application_process": [
+      "Step 1: Submit online proposal on the National Jute Board website to generate an acknowledgement.",
+      "Step 2: Send printed acknowledgement with covering letter and supporting documents to NJB Head Office (Kolkata) or Regional Office.",
+      "Step 3: Sign MoU upon selection, submit 50% bank guarantee, and install machinery within 1 month."
+    ],
+    "documents_required": [
+      "Organization Registration / Partnership Deed / Trade License & PAN Card",
+      "Aadhaar/Address Proof of Authorized Representative",
+      "Last 3 years Audited Financial Statements, Annual Reports, GST Returns, and last FY ITR",
+      "Project Experience Certificates, Approach Note, Bank Passbook, and Cancelled Cheque"
+    ]
+  },
+  {
+    "id": "scheme_050",
+    "ministry_or_state": "Ministry of Science and Technology",
+    "scheme_name": "Biotechnology Ignition Grant Scheme (BIG)",
+    "tags": ["BIG", "Biotechnology", "BIRAC", "Entrepreneur", "Ignition Grant", "Start-up"],
+    "details": "Flagship BIRAC scheme supporting biotech startups and individual entrepreneurs from ideation to Proof of Concept (PoC) across healthcare, life sciences, agriculture, industrial biotech, and clean energy.",
+    "benefits": [
+      "Milestone-based grant-in-aid of up to ₹50,00,000/- (approx. USD 75,000) for up to 18 months.",
+      "Technical, IP, legal, regulatory, business, and investor-connect mentoring through BIRAC and BIG Partners."
+    ],
+    "eligibility": [
+      "Individual: Indian citizen acting as Project Leader incubated (or intending to incubate) at a Bio-Incubator (with employer NOC or resignation undertaking if employed).",
+      "Company/LLP: Registered in India within the last 5 years with at least 51% resident Indian ownership and in-house R&D lab or incubator tie-up."
+    ],
+    "exclusions": ["Basic/exploratory research, Ph.D./academic research, or systematic clinical/field trials.", "Can be availed only once by any individual or startup."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register as a 'BIG User' on www.birac.nic.in during bi-annual calls (January 1st & July 1st) and submit online proposal.",
+      "Step 2: Undergo Eligibility Check, Preliminary Selection Committee screening, online expert review, and Thematic Technical Expert Panel (TEP) presentation (minimum score 60).",
+      "Step 3: Clear Expert Selection Committee (ESC) cut-off and BIG Partner due diligence."
+    ],
+    "documents_required": [
+      "Letter of intent/acceptance or MoU with Bio-Incubator",
+      "Letters of commitment from Scientific Advisors and technical team",
+      "Evidence of access to unique facilities and biological samples",
+      "NOC from employer/institution (if applicable) and non-duplication funding undertaking"
+    ]
+  },
+  {
+    "id": "scheme_051",
+    "ministry_or_state": "Ministry of Tourism",
+    "scheme_name": "Marketing Development Assistance (MDA) Scheme",
+    "tags": ["Financial Assistance", "International", "Operators", "Promotion", "Tourism"],
+    "details": "Launched under the Overseas Promotion & Publicity (OPP) Scheme to financially support approved Tourism Service Providers and State/UT Tourism Departments in promoting India in overseas markets.",
+    "benefits": [
+      "Up to ₹3,50,000/- per overseas tour/exhibition for Tourism Service Providers: 90% economy class airfare, 90% stall/exhibition charges, and lodging up to ₹10,000/night (max 5 nights).",
+      "Online overseas promotion & digital content creation: 50% of total cost up to ₹1,00,000/- per financial year."
+    ],
+    "eligibility": [
+      "Approved travel agents, tour operators, classified hotels/homestays, convention centers, or online aggregators with minimum Foreign Exchange Earnings (FEE) of ₹1.00–₹2.00 crore (max 2 tours/year) or above ₹2.00 crore (max 3 tours/year).",
+      "State/UT Tourism Departments are also eligible (exempt from FEE turnover limits)."
+    ],
+    "exclusions": ["Airfare and lodging are not reimbursed for State/UT Government representatives."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Submit prior approval application (Annexure-I) via email to mda-tourism@gov.in at least 21 days before the overseas tour.",
+      "Step 2: Within 45 days of tour completion, email reimbursement claim (Annexures II, III & IV) with proofs to mda-tourism@gov.in (no physical claims accepted)."
+    ],
+    "documents_required": [
+      "Prior Approval: Proof of Ministry/State Tourism approval, CA-certified FEE certificate, and non-debarment undertaking",
+      "Reimbursement: Air tickets, boarding passes/immigration stamps, 250-word tour report, and original payment receipts"
+    ]
+  },
+  {
+    "id": "scheme_052",
+    "ministry_or_state": "Ministry of Commerce and Industry",
+    "scheme_name": "Integrated Scheme for Export Promotion & Quality Improvement in Spices: Small Cardamom Replanting/New Planting",
+    "tags": ["Agriculture", "Plant", "Planting", "Replanting"],
+    "details": "Implemented by Spices Board India (2021-22 to 2025-26) to assist growers in Karnataka and other states with systematic replanting of old/diseased plantations and new planting of small cardamom.",
+    "benefits": [
+      "General Category: 33.33% of cultivation cost up to ₹75,000/- per Ha (payable in two annual installments of ₹37,500/-).",
+      "SC/ST Category: 75% of cultivation cost up to ₹1,68,000/- per Ha (payable in two annual installments of ₹84,000/-)."
+    ],
+    "eligibility": [
+      "Individual registered small cardamom growers in Karnataka and other suitable states with landholdings between 0.10 Ha and 8 Ha.",
+      "Minimum 0.10 Ha continuous block (max 2 Ha/year, 8 Ha over 5 years) with minimum plant population of 3,000/ha (pure crop) or 1,500/ha (intercropped)."
+    ],
+    "exclusions": ["Second-time benefit for the same area is barred for 8 years (except in certified natural calamities or devastating pest attacks)."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register and verify OTP on the ServicesPlus portal.",
+      "Step 2: Log in, select the Spices Board Small Cardamom scheme, fill in land/crop details, and submit for official inspection."
+    ],
+    "documents_required": [
+      "Land ownership/legal possession document & current year land tax receipt/RTC",
+      "CRC endorsement & Survey plan issued by Village Officer / registered surveyor",
+      "Aadhaar Card & Copy of Bank Passbook"
+    ]
+  },
+  {
+    "id": "scheme_053",
+    "ministry_or_state": "Ministry of Education",
+    "scheme_name": "AICTE-Lilavati Award",
+    "tags": ["AICTE", "Financial Assistance", "Women Empowerment"],
+    "details": "Recognizes teams of students and faculty from AICTE-approved institutions for impactful interventions promoting gender equality, women's health, self-defence, sanitation, literacy, entrepreneurship, and innovation.",
+    "benefits": ["Cash prizes awarded to 24 winning teams (3 per sub-theme across 8 sub-themes): Winner: ₹1,00,000/-; First Runner-up: ₹75,000/-; Second Runner-up: ₹50,000/-."],
+    "eligibility": [
+      "Teams of up to 5 members (with at least 2 women members) comprising students and/or faculty from AICTE-approved institutions or Deemed Universities.",
+      "Must showcase impactful women-empowerment work undertaken in the last 2 years."
+    ],
+    "exclusions": [],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Institution registers using Permanent Institute ID (PID) at https://lilavati.aicte-india.org/signup and activates account.",
+      "Step 2: Log in, fill Institute, Faculty, and Student details, select sub-theme, upload geotagged photos and 4–5 minute video, and submit (max 5 applications per institute)."
+    ],
+    "documents_required": [
+      "Geotagged photographs of intervention locations and activities (PDF, max 5 MB)",
+      "Appreciation letters from Government/organizations and media clippings (PDF, max 5 MB)",
+      "High-resolution video showcasing work (max 4–5 minutes, max 150 MB)",
+      "Signed and stamped Nomination Declaration (Annexure)"
+    ]
+  },
+  {
+    "id": "scheme_054",
+    "ministry_or_state": "Ministry of Education",
+    "scheme_name": "AICTE-Swanath Scholarship Scheme For Students",
+    "tags": ["Orphan", "Scholarship"],
+    "details": "Provides annual lump-sum scholarships to orphans, children who lost one or both parents to Covid-19, and wards of Armed Forces/CAPF personnel martyred in action pursuing Degree or Diploma courses in AICTE-approved institutions.",
+    "benefits": [
+      "₹50,000/- per annum lump sum for every year of study (up to 4 years for Degree and 3 years for Diploma) toward college fees, computer, books, and equipment.",
+      "2,000 scholarships awarded annually (1,000 Degree, 1,000 Diploma)."
+    ],
+    "eligibility": [
+      "Orphan, ward of parent(s) deceased due to Covid-19, or ward of martyred Armed Forces / Central Paramilitary Forces personnel.",
+      "Enrolled full-time in a regular Degree or Diploma course at an AICTE-approved institution.",
+      "Annual family income from all sources must not exceed ₹8,00,000/-."
+    ],
+    "exclusions": ["Recipients of any other Central Government, State Government, or AICTE-sponsored scholarship."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register on the National Scholarships Portal (NSP) and generate an OTR ID via Aadhaar FaceAuth on the NSP OTR App.",
+      "Step 2: Log in with OTR ID, fill in the application form, upload documents, and submit for two-level verification (Institute and State Nodal Agency)."
+    ],
+    "documents_required": [
+      "Bonafide Certificate from institution & Category Certificate (if applicable)",
+      "Class 10th and 10+2 Marksheets",
+      "Orphans: Death certificates of both parents or Tehsildar/SDM certificate (Annexure-I)",
+      "Covid-19 cases: Death certificate mentioning Covid-19 & current year income certificate (<₹8 lakh)",
+      "Martyred Armed Forces/CAPF wards: Death certificate, Shaheed Certificate, and current year income certificate (<₹8 lakh)"
+    ]
+  },
+  {
+    "id": "scheme_055",
+    "ministry_or_state": "Ministry of Science and Technology",
+    "scheme_name": "Indo-French Postdoctoral Research Programme for Women in Science (PROWIS-I)",
+    "tags": ["CEFIPRA", "Fellowship", "French", "Postdoctoral", "Research", "Science", "Woman"],
+    "details": "Implemented by CEFIPRA to provide 3-to-4-month collaborative research mobility between India and France for young women scientists in STEM.",
+    "benefits": [
+      "Indian Nationals: €2,000/- per month fellowship + miscellaneous allowances + round-trip international airfare between India and France.",
+      "French Nationals: ₹90,000/- per month fellowship + miscellaneous allowances + round-trip international airfare between France and India."
+    ],
+    "eligibility": [
+      "Indian or French women scientists holding a Ph.D. degree and a sanctioned/tenured post (or active postdoctoral position in France) at a recognized university/research institution.",
+      "Must not have availed any postdoctoral fellowship in France/India during the past 5 years."
+    ],
+    "exclusions": ["Cannot be availed simultaneously with any other fellowship."],
+    "application_mode": ["Online"],
+    "application_process": ["Step 1: Register and apply online via the CEFIPRA portal (https://www.cefipra.org/)."],
+    "documents_required": [
+      "Invitation/hosting letter from host scientist/institution in India or France",
+      "Two-page STEM research proposal",
+      "No Objection Certificate (NOC) from current employer",
+      "Recent Photograph, Passport, and Educational Certificates"
+    ]
+  },
+  {
+    "id": "scheme_056",
+    "ministry_or_state": "Ministry of Home Affairs",
+    "scheme_name": "Prime Minister's Scholarship Scheme for Wards of CAPFs & Assam Rifles (PMSS)",
+    "tags": ["Assam Rifles", "CAPF", "Scholarship", "Student", "Ward", "Widow"],
+    "details": "Supports higher technical and professional education for dependent wards and widows of Central Armed Police Forces (CAPFs) and Assam Rifles personnel (2,000 fresh scholarships annually, split equally between boys and girls).",
+    "benefits": ["₹3,000/- per month (₹36,000/- paid annually) for girls and ₹2,500/- per month (₹30,000/- paid annually) for boys for up to 5 years via PFMS/DBT."],
+    "eligibility": [
+      "Wards/widows of deceased, disabled, gallantry-awarded, retired, or serving CAPFs & Assam Rifles personnel (PBOR), prioritized from Category A to G (maximum 2 children per family).",
+      "Pursuing a first professional degree course (BE/B.Tech, MBBS, BDS, B.Ed, BBA, BCA, B.Pharma, B.Sc Nursing/Agri, MBA, MCA) at a UGC/AICTE/MCI-approved institution.",
+      "Minimum 60% marks in Minimum Entry Qualification (10+2/Diploma/Graduation) for fresh applicants; minimum 50% in each subsequent year for renewal."
+    ],
+    "exclusions": ["Wards of civilian employees, distance/correspondence students, students studying abroad, or recipients of other scholarships/stipends."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Complete New Registration on the National Scholarship Portal (https://scholarships.gov.in/).",
+      "Step 2: Log in, select PMSS, fill in details, upload required certificates, and submit."
+    ],
+    "documents_required": [
+      "Aadhaar Card & Aadhaar-seeded nationalized bank account details",
+      "Service Certificate issued by Head of Office (Annexure-A, for serving personnel)",
+      "Attested Marksheet of Minimum Entry Qualification (10+2/Diploma/Graduation)",
+      "PPO/Discharge Book, Disability Certificate, Death Certificate, or Gallantry Award Certificate (as applicable)"
+    ]
+  },
+  {
+    "id": "scheme_057",
+    "ministry_or_state": "Ministry of Agriculture and Farmers Welfare",
+    "scheme_name": "Sub-Mission on Agricultural Extension (SMAE) / Agricultural Extension",
+    "tags": ["Agricultural", "Extension", "Farmer", "Training"],
+    "details": "Umbrella extension program under Krishonnati Yojana comprising ATMA extension reforms, Mass Media Support (DD Kisan, Kisan Call Centres on 1800-180-1551), AC&ABC, Skill Training of Rural Youth (STRY), and DAESI input-dealer diplomas.",
+    "benefits": [
+      "Toll-free expert agricultural advisory (6:00 AM to 10:00 PM daily on 1800-180-1551) in local dialects.",
+      "45-day specialized startup training and credit-linked back-end subsidy for agri-graduates (AC&ABC).",
+      "Vocational skill training for rural youth/artisans (STRY) and 1-year para-extension diploma for agri-input dealers (DAESI)."
+    ],
+    "eligibility": ["Farmers across India for advisory services; candidates aged 18–60 with degree/diploma/intermediate (+2 with 55%) in agriculture or allied subjects for AC&ABC entrepreneurship support."],
+    "exclusions": [],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: For AC&ABC training, register online at https://acabcmis.gov.in/ApplicantReg.aspx.",
+      "Step 2: Link Aadhaar details and submit identity/qualification documents to the Nodal Training Institute."
+    ],
+    "documents_required": [
+      "Aadhaar Card or Aadhaar Enrolment Slip",
+      "Identity and Address Proof (Voter ID / PAN / Passport / Ration Card / Driving License)",
+      "Bank or Post Office Passbook",
+      "Educational Qualification Certificates"
+    ]
+  },
+  {
+    "id": "scheme_058",
+    "ministry_or_state": "Ministry of Defence",
+    "scheme_name": "Agnipath Yojana",
+    "tags": ["Agniveer", "Armed Forces", "Employment", "Indian Air Force", "Indian Army", "Indian Navy", "Military", "Youth"],
+    "details": "HR recruitment scheme inducting Indian youth as 'Agniveers' into the Indian Army, Navy, and Air Force for a 4-year engagement period, with up to 25% of each batch eligible for permanent regular cadre enrolment.",
+    "benefits": [
+      "Customized monthly salary package: Year 1: ₹30,000 (₹21,000 in-hand); Year 2: ₹33,000 (₹23,100 in-hand); Year 3: ₹36,500 (₹25,580 in-hand); Year 4: ₹40,000 (₹28,000 in-hand), plus Risk & Hardship allowances.",
+      "Tax-exempt 'Seva Nidhi' exit package of approx. ₹11.71 lakh (including accrued interest) after 4 years.",
+      "Non-contributory Life Insurance Cover of ₹48 lakh during the 4-year engagement."
+    ],
+    "eligibility": [
+      "Indian citizen aged 17.5 to 21 years (23 years for 2022 intake).",
+      "Must meet educational qualifications and physical/medical standards prescribed by the respective Armed Force."
+    ],
+    "exclusions": ["Applicable only at the soldier/sailor/airman (non-officer) level; no entitlement to pension or gratuity."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Apply online via the official recruitment portals of the Indian Army, Indian Navy, or Indian Air Force.",
+      "Step 2: Appear for online STAR/entrance tests, specialized recruitment rallies, physical/medical tests, and sign terms (parental consent required if under 18)."
+    ],
+    "documents_required": [
+      "Aadhaar Card & Proof of Address",
+      "Highest Educational Qualification Certificates",
+      "Medical Category Certificate & Domicile Certificate",
+      "Passport-size photographs & Written pledge of non-involvement in violent protests"
+    ]
+  },
+  {
+    "id": "scheme_059",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "AVYAY - National Action Plan for Senior Citizens: Health and Shelter for Senior Citizens",
+    "tags": ["Health", "Healthcare", "Senior Citizen", "Shelter", "Welfare"],
+    "details": "Component of Atal Vayo Abhyuday Yojana (AVYAY) implemented through IPSrC and SAPSrC to fund Senior Citizen Homes (Old Age Homes) and Continuous Care Homes providing shelter, food, and medical care to indigent seniors.",
+    "benefits": [
+      "Annual recurring Grant-in-Aid based on city category (X/Y/Z): ₹24.38 lakh–₹25.04 lakh for 25-beneficiary Senior Citizen Homes; ₹41.12 lakh–₹42.11 lakh for 50-beneficiary homes; ₹30.11 lakh–₹30.77 lakh for Continuous Care Homes (min 20 beneficiaries).",
+      "Non-recurring grants every 5 years (₹3,09,105/- to ₹4,12,140/-) including CCTV and website setup, plus up to ₹10,000/- funeral expense reimbursement.",
+      "90% project funding for State Action Plan (SAPSrC) initiatives."
+    ],
+    "eligibility": [
+      "Beneficiaries: Indigent senior citizens or senior citizens afflicted with Alzheimer's/Dementia requiring continuous nursing care.",
+      "Implementing Agencies: State/UT Govts, PRIs, ULBs, NYKS, or registered NGOs/Public Trusts/Section 25 companies with at least 2 years of registration and social sector experience."
+    ],
+    "exclusions": ["New Mobile Medicare Units under IPSrC and new Physiotherapy Clinics under SAPSrC are excluded."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: State/UT uploads district gap survey on the E-anudaan portal and publishes open notifications.",
+      "Step 2: Implementing agencies submit new or renewal proposals (before April 30th for renewals) online on E-anudaan.",
+      "Step 3: District Collector authenticates certificates and recommends by June 15th; Screening Committee sanctions by June 25th.",
+      "Step 4: Grants disbursed via PFMS/EAT module in two half-yearly installments linked to contactless attendance."
+    ],
+    "documents_required": [
+      "Society/Trust Registration Certificate, MoA, Rules/Objectives, Managing Committee list, and Organization PAN Card",
+      "Last 2 years Annual Reports, CA-audited financial statements, GFR Rule 238 Utilization Certificate (for renewals), and Item-wise Budget Estimates",
+      "Qualified Staff List, Beneficiary List, Notarized Rent/Lease Agreement, and Bank Authorization Letter"
+    ]
+  },
+  {
+    "id": "scheme_060",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "PM-YASASVI: Top Class College Education for OBC, EBC and DNT Students",
+    "tags": ["DNT", "EBC", "Education", "Higher Education", "OBC", "PM-YASASVI", "Scholarship", "Student", "Top Class College"],
+    "details": "A 100% Centrally funded sub-scheme under PM-YASASVI providing comprehensive financial assistance to meritorious OBC, EBC, and DNT students pursuing full-time higher education beyond Class XII in notified 'Top Class' institutions.",
+    "benefits": [
+      "Full tuition fee and non-refundable charges paid directly to the institution via DBT (capped at ₹2.00 lakh/annum for private sector institutions and ₹3.72 lakh/annum for private sector flying clubs).",
+      "Living expenses of ₹3,000/- per month and ₹5,000/- per annum for books and stationery paid directly to the student via DBT.",
+      "One-time assistance up to ₹45,000/- during the course for a computer/laptop with accessories (UPS and printer)."
+    ],
+    "eligibility": [
+      "Student belonging to OBC, EBC, or DNT categories pursuing full-time post-Class XII courses in notified Top Class institutions (IIMs, IITs, IIITs, AIIMSs, NITs, NIFTs, NIDs, NLUs, NAAC A++/A+, Top 100 NIRF, or DGCA-approved flying institutes).",
+      "Total annual family income from all sources up to ₹2.50 lakh.",
+      "30% of institution-allotted slots are reserved for eligible girl students; maximum 2 siblings per family can avail of the scheme."
+    ],
+    "exclusions": ["More than 2 siblings in the same family; scholarship terminates if the student fails to get promoted to the next semester/class."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register on the National Scholarship Portal (https://scholarships.gov.in/) under Applicant Corner.",
+      "Step 2: Log in with Application ID and password, select the PM-YASASVI Top Class College Education scheme, complete the form, upload documents, and submit (annual renewal required)."
+    ],
+    "documents_required": [
+      "Aadhaar Card & Passport-size photograph",
+      "Educational qualification marksheets/certificates & Admission Rank Proof",
+      "Valid Income Certificate & Domicile Certificate",
+      "Caste/Community Certificate & Disability Certificate (if applicable)",
+      "Bank Account details, Fee details proof, and Sibling Affidavit"
+    ]
+  },
+  {
+    "id": "scheme_061",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "PM-YASASVI: Pre-Matric Scholarship for OBC, EBC and DNT Students",
+    "tags": ["DNT", "EBC", "OBC", "PM-YASASVI", "Pre-Matric", "Scholarship", "Student"],
+    "details": "A Centrally Sponsored Scheme under PM-YASASVI providing annual academic allowances to OBC, EBC, and DNT students studying full-time in Classes IX and X in Government schools.",
+    "benefits": ["Consolidated academic allowance of ₹4,000/- per annum paid directly via DBT (preferably through Aadhaar Payment Bridge - AePS)."],
+    "eligibility": [
+      "Indian national studying full-time in Class IX or Class X in a Government school.",
+      "Must belong to OBC, EBC, or DNT categories with annual parental/guardian income not exceeding ₹2,50,000/-.",
+      "Minimum 75% attendance in the previous academic year; 30% slots reserved for girls and at least 5% coverage for students with disabilities."
+    ],
+    "exclusions": ["Students studying in private schools, repeating a class, or availing any other pre-matric educational scholarship; capped at 2 boys per family (no limit for girls)."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register on the National Scholarship Portal (https://scholarships.gov.in/) or the respective State/UT scholarship portal.",
+      "Step 2: Log in, fill out the application form, upload required certificates, and submit online."
+    ],
+    "documents_required": [
+      "Aadhaar Card & Passport-size photograph",
+      "Educational qualification marksheets/certificates",
+      "Income Certificate & Domicile Certificate",
+      "Caste/Community Certificate & Disability Certificate (if applicable)",
+      "Bank Account details"
+    ]
+  },
+  {
+    "id": "scheme_062",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "NBCFDC General Loan Scheme (Individual Loan Scheme)",
+    "tags": ["Backward Class", "Empowerment", "Entrepreneur", "Loan", "OBC"],
+    "details": "Implemented by the National Backward Classes Finance and Development Corporation (NBCFDC) through State Channelizing Agencies and partner banks to provide concessional loans to Backward Class beneficiaries for education and income-generating activities.",
+    "benefits": [
+      "Maximum loan up to ₹25 lakh per beneficiary (NBCFDC finances up to 85% of project cost; remaining 15% covered by channel partner/beneficiary).",
+      "Income-generating activities: Up to ₹1.25 lakh at 7% p.a. interest (4-year repayment); ₹1.25 lakh to ₹25 lakh at 8% p.a. interest (7-year repayment).",
+      "Education loans: Up to ₹25 lakh at 8% p.a. interest (up to 10-year repayment including a 5-year moratorium)."
+    ],
+    "eligibility": ["Member of a Backward Class notified by the Central or State Government.", "Annual family income up to ₹5 lakh."],
+    "exclusions": [],
+    "application_mode": ["Online", "Offline"],
+    "application_process": [
+      "Step 1: Obtain the prescribed application form from the NBCFDC channel partner (SCA or partner bank) in the applicant's district.",
+      "Step 2: Fill in the loan purpose, proposed activity/education details, and submit with supporting documents to the district office."
+    ],
+    "documents_required": [
+      "Proof of Identity (Aadhaar Card) & Passport-size photograph",
+      "Backward Class Caste Certificate issued by District Administration",
+      "Income Certificate (issued by Competent Authority, AAY/BPL Card, or Gazetted Officer/Branch Manager endorsed self-certification)",
+      "Domicile Certificate"
+    ]
+  },
+  {
+    "id": "scheme_063",
+    "ministry_or_state": "Ministry of Finance",
+    "scheme_name": "Stand-Up India Scheme",
+    "tags": ["Business", "Entrepreneur", "Finance", "Loan"],
+    "details": "Facilitates bank loans between ₹10 lakh and ₹1 Crore to at least one Scheduled Caste (SC) or Scheduled Tribe (ST) borrower and at least one Woman borrower per bank branch for setting up a greenfield enterprise in manufacturing, services, trading, or agri-allied sectors.",
+    "benefits": [
+      "Composite loan (inclusive of term loan and working capital) between ₹10 lakh and ₹100 lakh, accompanied by a RuPay debit card.",
+      "Hand-holding support via the SIDBI portal covering training, mentoring, project report preparation, work shed/utility support, and subsidy linkages."
+    ],
+    "eligibility": [
+      "SC/ST and/or Woman entrepreneur aged at least 18 years setting up a greenfield enterprise.",
+      "For non-individual enterprises, at least 51% of shareholding and controlling stake must be held by an SC/ST or Woman entrepreneur.",
+      "Applicant must not be in default to any bank or financial institution."
+    ],
+    "exclusions": ["Brownfield/existing enterprises (finance is restricted to greenfield projects)."],
+    "application_mode": ["Online", "Offline"],
+    "application_process": [
+      "Step 1: Register on the Stand-Up Mitra portal (https://www.standupmitra.in/Login/Register) or approach a bank branch / Lead District Manager (LDM).",
+      "Step 2: Enter business location, category (SC/ST/Woman), stake details, desired loan amount, and hand-holding requirements.",
+      "Step 3: Complete loan formalities with the linked financial institution."
+    ],
+    "documents_required": [
+      "Identity, Residence, and Business Address Proofs",
+      "Proof of non-default from banks/financial institutions & Promoters' Assets/Liabilities statement with latest ITRs",
+      "Memorandum & Articles of Association / Partnership Deed / Certificate of Incorporation (proving ≥51% SC/ST/Woman stake)",
+      "SC/ST Caste Certificate (if applicable), Rent Agreement/Title Deeds, and Pollution Control clearance",
+      "Projected balance sheets (and detailed Project Report, group balance sheets, and unit profile for loans above ₹25 lakh)"
+    ]
+  },
+  {
+    "id": "scheme_064",
+    "ministry_or_state": "Karnataka",
+    "scheme_name": "Pension Scheme (Karnataka Building & Other Construction Workers Welfare Board - KBOCWWB)",
+    "tags": ["Building Worker", "Construction Worker", "Labour", "Pension", "Senior Citizen"],
+    "details": "A state welfare scheme by the Department of Labour, Karnataka providing a monthly pension to registered unorganized building and construction workers upon reaching 60 years of age.",
+    "benefits": ["Monthly pension of up to ₹3,000/-."],
+    "eligibility": [
+      "Unorganized building/construction worker (aged 18+ with at least 90 days of construction work in a year) registered under KBOCWWB.",
+      "Must have reached 60 years of age and been a registered beneficiary of the Board for at least 3 consecutive years prior to turning 60.",
+      "Must renew Board registration every 3 years (with a 1-year grace period)."
+    ],
+    "exclusions": ["Workers already availing similar pension benefits from any other government scheme."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register as a construction worker on the official KBOCWWB website using Aadhaar-linked mobile OTP and submit 90-day work proof.",
+      "Step 2: Once registration is approved and eligibility criteria are met, log in, navigate to 'Schemes', select the Pension Scheme, upload documents, and submit.",
+      "Step 3: Submit a Living Certificate every year to the sanctioning authority."
+    ],
+    "documents_required": [
+      "Original Identity Card issued by KBOCWWB",
+      "Employment Certificate / 90 Days Work Certificate (Form V(A)/V(B)/V(C)/V(D))",
+      "Self-attested Aadhaar Card, Age Proof (Voter ID/Aadhaar), and Ration Card (optional)",
+      "Annual Living Certificate (post-sanction)"
+    ]
+  },
+  {
+    "id": "scheme_065",
+    "ministry_or_state": "Ministry of Social Justice and Empowerment",
+    "scheme_name": "The NSFDC Internship Scheme",
+    "tags": ["Internship", "Opportunity", "Skill Development", "Student"],
+    "details": "Implemented by the National Scheduled Castes Finance & Development Corporation (NSFDC) to offer Summer (April–August) and Winter (October–February) internships exposing students to CPSE operations and socio-economic development schemes for Scheduled Castes.",
+    "benefits": [
+      "Practical exposure to CPSE operations, research, project management, and policy implementation.",
+      "Certificate of Experience upon successful completion (minimum 60% attendance required)."
+    ],
+    "eligibility": [
+      "Student pursuing or having completed an undergraduate, graduate, or postgraduate degree from a recognized university/institution in India.",
+      "Must bring own laptop and apply at least 1 month prior to the desired internship period (max once per financial year)."
+    ],
+    "exclusions": ["Unpaid internship: No stipend, financial incentive, or travel allowance is provided."],
+    "application_mode": ["Online"],
+    "application_process": ["Step 1: Email detailed resume, academic documents, and NOC (Annexure-A) to hr.nsfdc@gmail.com and hrd-nsfde@nic.in with the subject 'NSFDC Internship Programme' at least one month in advance."],
+    "documents_required": [
+      "Detailed Resume",
+      "Academic Marksheets and Degree Certificate",
+      "No Objection Certificate (NOC) from educational institution (Annexure-A)",
+      "School/College ID Proof"
+    ]
+  },
+  {
+    "id": "scheme_066",
+    "ministry_or_state": "Ministry of Earth Sciences",
+    "scheme_name": "National Centre for Earth Science Studies (NCESS) Internship Scheme",
+    "tags": ["Dissertation", "Graduation", "Internship", "NCESS", "Post Graduation", "Research", "Research Scholar", "Student", "Training"],
+    "details": "Provides at least 8 weeks of continuous research training and dissertation opportunities in earth, environmental, and interdisciplinary sciences at ESSO-NCESS.",
+    "benefits": ["Certificate of Internship upon successful completion of at least 8 weeks of continuous training."],
+    "eligibility": ["Students from recognized universities/institutes in: 5-year Integrated M.Sc./M.Sc. Tech./M.Tech (7th–9th Semester), 3-year M.Sc./M.Sc. Tech (3rd–5th Semester), 2-year M.Sc./M.Sc. Tech./M.Tech (2nd–3rd Semester), or B.Sc. Final Year."],
+    "exclusions": ["Unpaid internship: No stipend or financial aid is provided.", "Candidates selected earlier who failed to join are ineligible; training shorter than 8 continuous weeks is not considered."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Submit online application in the prescribed format during the biannual windows (1st–29th February and 1st–30th September).",
+      "Step 2: Selected candidates must bring a printout of the application form duly signed and sealed by their Head of Department upon arrival."
+    ],
+    "documents_required": [
+      "Certificates/Marksheets of Educational Qualifications",
+      "Printed application form signed and sealed by HoD (at the time of joining)"
+    ]
+  },
+  {
+    "id": "scheme_067",
+    "ministry_or_state": "Karnataka",
+    "scheme_name": "Charmashilpa Scheme",
+    "tags": ["Artisans", "Co-operative Society", "Financial Assistance", "SHGs", "Subsidy"],
+    "details": "A Karnataka state welfare scheme modernizing leather artisans' production methods by providing subsidy-linked financial assistance to establish mechanized production units.",
+    "benefits": [
+      "Total financial assistance of ₹10,00,000/- per unit: ₹5,00,000/- as Government subsidy and ₹5,00,000/- as bank loan.",
+      "Cost breakdown: ₹3,50,000/- for machinery, ₹6,00,000/- for working capital (raw materials and labor), and ₹50,000/- for other expenses."
+    ],
+    "eligibility": [
+      "Leather artisans, Artisan SHGs, or Co-operative societies belonging to specified Scheduled Caste sub-castes (such as Arundathiyar, Chamar, Madiga, Mochi, Dhor, Samagara, Aadhi Karnataka, Aadhi Dravida, Aadhi Andhra, etc.) in Karnataka.",
+      "Minimum age of 18 years; annual family income not exceeding ₹30,000/- (rural) or ₹25,000/- (urban)."
+    ],
+    "exclusions": ["Applicants or family members employed in government/semi-government organizations or who have availed benefits under other schemes (except training)."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register on the Seva Sindhu Portal using Aadhaar and DigiLocker verification.",
+      "Step 2: Navigate to 'Department & Services -> Social Welfare Department -> Charmashilpa Scheme', click 'Apply Online', fill in details, and submit to receive an Application ID."
+    ],
+    "documents_required": [
+      "Aadhaar Card & Caste Certificate with RD number",
+      "Annual Income Certificate & Ration Card",
+      "Passport-size photographs of applicant and spouse & E-Shram card (for cobblers/shoemakers)",
+      "First page of SHG Bank Passbook, Detailed Project Report (DPR), and Loan documents"
+    ]
+  },
+  {
+    "id": "scheme_068",
+    "ministry_or_state": "Ministry of Science and Technology",
+    "scheme_name": "WISE Post-Doctoral Fellowship (WISE-PDF)",
+    "tags": ["Fellowship", "KIRAN", "Post-Doctoral", "Research", "WISE", "Woman"],
+    "details": "Implemented by DST under the WISE-KIRAN umbrella to support women scientists and technologists aged 27–60 years as bench-level researchers in Physical/Mathematical, Chemical, Life, Earth/Atmospheric Sciences, and Engineering/Technology.",
+    "benefits": [
+      "Monthly fellowship of ₹55,000/- per month plus HRA as per DST norms for up to 3 years.",
+      "Research Grant of ₹2.0 lakh per year, small equipment grant up to ₹3.0 lakh, and institutional overhead charges."
+    ],
+    "eligibility": [
+      "Women scientists aged 27 to 60 years holding a Ph.D. in Basic/Applied Science or equivalent (MD, MS, MDS).",
+      "Temporarily employed researchers/postdocs may apply but must leave their prior assignment upon approval (career break is encouraged but not mandatory)."
+    ],
+    "exclusions": ["Candidates holding regular/permanent employment."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Register and log in on the DST-WISE portal (https://onlinewosa.gov.in/) (open throughout the year).",
+      "Step 2: Upload Project Proposal Documents (max 2 MB per file), preview, and click 'Final Submit' (no hard copy required)."
+    ],
+    "documents_required": [
+      "Project Proposal Document & Signed Biodata of PI and Mentor (in portal formats)",
+      "Proof of Age (Birth / Class 10th certificate) & Highest Degree Certificate",
+      "PI Photograph and Signature",
+      "Caste Certificate, Disability Certificate, and HRA Form (if applicable)"
+    ]
+  },
+  {
+    "id": "scheme_069",
+    "ministry_or_state": "Ministry of Science and Technology",
+    "scheme_name": "DST Mobility Scheme (KIRAN)",
+    "tags": ["Academicians", "Capacity Building", "Fellowship", "KIRAN", "Mobility", "Women Scientist"],
+    "details": "Launched under DST's KIRAN program to support permanent women scientists/academicians in Government institutions facing relocation challenges (marriage, spouse transfer, ailing parents, children's education) by offering a contractual independent research award at the new location.",
+    "benefits": [
+      "Consolidated monthly salary emoluments plus need-based support for one manpower staff.",
+      "Research grant of ₹5,00,000/- per annum for consumables, contingencies, travel, and minor equipment for up to 5 years (non-renewable)."
+    ],
+    "eligibility": [
+      "Woman scientist/academician holding a permanent position in a Government Institution/R&D Lab/University willing to resign or take long leave to relocate.",
+      "New location must be more than 500 km away from the present city; upper age limit is 50 years."
+    ],
+    "exclusions": ["Not renewable beyond the maximum 5-year tenure."],
+    "application_mode": ["Offline"],
+    "application_process": [
+      "Step 1: Prepare a full research proposal in the prescribed format available at https://dst.gov.in or http://online-wosa.gov.in.",
+      "Step 2: Send 5 copies of the application via speed post to Department of Science and Technology, Technology Bhawan, New Mehrauli Road, New Delhi-110016, superscribed with 'Mobility Scheme'."
+    ],
+    "documents_required": [
+      "Identity Proof, Age Proof, and Bank Account Details",
+      "Research Proposal & Academic/Professional Certificates",
+      "Proof of Current Permanent Employment & Relocation Proof (>500 km)"
+    ]
+  },
+  {
+    "id": "scheme_070",
+    "ministry_or_state": "Ministry of Youth Affairs and Sports",
+    "scheme_name": "Scheme of Human Resources Development in Sports: Fellowship Programme & Assistance to Match Officials/Coaches",
+    "tags": ["Fellowship", "Sports Law", "Training", "Abroad", "Coach", "Financial Assistance"],
+    "details": "Implemented by the Department of Sports (with SAI, LNIPE, NDTL, NADA, NSU) to fund short-term (3–6 months) and long-term (up to 2 years) specialized sports science fellowships as well as up to 1-year specialized training abroad for coaches and match officials.",
+    "benefits": [
+      "Fellowships in India/abroad in sports science, medicine, nutrition, coaching, management, and law (DoP&T rates for Govt/Autonomous Body employees).",
+      "Specialized training abroad (up to 1 year) for coaches/match officials: Round-trip economy airfare, maintenance allowance up to US$ 1,000/month, up to US$ 350/year for books/apparatus, plus actual tuition, exam, and health insurance fees."
+    ],
+    "eligibility": [
+      "Indian national based in India, aged up to 55 years (no age bar for match officials appearing in qualifying exams), holding confirmed admission at a UGC/AICTE or foreign government-recognized institution.",
+      "Long-term fellowships (up to 2 years) are restricted to permanent employees of SAI, LNIPE, NDTL, NADA, and NSU; short-term fellowships are also open to National/International athletes and coaches.",
+      "For specialized training abroad, coaches must have ≥2 years State-level coaching experience and match officials must hold an international 'A' grade certificate with Olympics/CWG/Asian Games/World Championship officiating experience."
+    ],
+    "exclusions": ["Persons of Indian Origin (PIO) and Overseas Citizens of India (OCI)."],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Submit application online at dbtyas-sports.gov.in (routed through SAI, recognized NSF, or IOA for coaches/match officials) at least by the 20th day of the month preceding the bi-monthly Designated Committee meeting.",
+      "Step 2: Submit original documents to the Department of Sports upon selection."
+    ],
+    "documents_required": [
+      "Copy of Passport / PAN / Driving License / Aadhaar Card & Birth/Secondary School Certificate",
+      "Institution Admission/Offer Letter with complete fee breakup",
+      "Employer NOC (if employed)",
+      "Surety Bond on ₹100 Non-Judicial Stamp Paper committing to 3 years contractual service with SAI or designated body"
+    ]
+  },
+  {
+    "id": "scheme_071",
+    "ministry_or_state": "Ministry of Youth Affairs and Sports",
+    "scheme_name": "Scheme of Human Resources Development in Sports: Exchange of Knowledge / Research / Ideas (Seminars & Conferences)",
+    "tags": ["Conference", "Financial Assistance", "Research", "Seminars", "Workshops"],
+    "details": "Provides travel and participation financial assistance to sports professionals and university faculty invited to chair sessions, deliver keynote addresses, or present accepted research papers at reputed seminars, workshops, and conferences in India or abroad.",
+    "benefits": [
+      "Permanent Central/State/UT Govt and Autonomous Body employees: Economy class international airfare, airport taxes, mandatory local transport, and AC 2-Tier train fare (or economy airfare for >500 km) for domestic travel.",
+      "Permanent faculty of Govt-funded and UGC-regulated universities: Air travel expenses for participation in India or abroad."
+    ],
+    "eligibility": ["Sports professional or permanent faculty member invited to chair an event, deliver a keynote address, or present an accepted research paper of practical/academic significance in sports sciences."],
+    "exclusions": [],
+    "application_mode": ["Online"],
+    "application_process": [
+      "Step 1: Apply online via dbtyas-sports.gov.in by the 20th day of the month preceding the Designated Committee meeting.",
+      "Step 2: Submit original documents upon approval and file a post-event report within 15 days of completion."
+    ],
+    "documents_required": [
+      "Event Organizer Invitation Letter, Acceptance Letter, Research Paper, and Event Brochure/Schedule",
+      "Employer Certificate (for Government employees), Identity Proof, Travel Details, and Bank Account Details",
+      "Post-event completion report (within 15 days)"
+    ]
+  }
+]

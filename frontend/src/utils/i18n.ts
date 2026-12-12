@@ -1,0 +1,116 @@
+import type { LanguageCode } from '../types/welfair'
+
+export const SUPPORTED_LANGUAGES: {
+  code: LanguageCode
+  label: string
+  nativeLabel: string
+  speechLang: string
+}[] = [
+  { code: 'en', label: 'English', nativeLabel: 'English', speechLang: 'en-IN' },
+  { code: 'hi', label: 'Hindi', nativeLabel: 'हिन्दी', speechLang: 'hi-IN' },
+  { code: 'kn', label: 'Kannada', nativeLabel: 'ಕನ್ನಡ', speechLang: 'kn-IN' },
+  { code: 'ta', label: 'Tamil', nativeLabel: 'தமிழ்', speechLang: 'ta-IN' },
+  { code: 'te', label: 'Telugu', nativeLabel: 'తెలుగు', speechLang: 'te-IN' },
+  { code: 'mr', label: 'Marathi', nativeLabel: 'मराठी', speechLang: 'mr-IN' },
+  { code: 'bn', label: 'Bengali', nativeLabel: 'বাংলা', speechLang: 'bn-IN' },
+  { code: 'gu', label: 'Gujarati', nativeLabel: 'ગુજરાતી', speechLang: 'gu-IN' },
+  { code: 'ml', label: 'Malayalam', nativeLabel: 'മലയാളം', speechLang: 'ml-IN' },
+  { code: 'pa', label: 'Punjabi', nativeLabel: 'ਪੰਜਾਬੀ', speechLang: 'pa-IN' },
+]
+
+const TRANSLATIONS: Partial<Record<LanguageCode, Record<string, string>>> = {
+  en: {
+    appName: 'WelFair',
+    tagline: 'Discover government welfare schemes, check eligibility, and prepare your application.',
+    continueGuest: 'Continue as Guest',
+    createProfile: 'Create Local Profile',
+    selectLanguage: 'Choose Your Preferred Language',
+    privacyNote:
+      'Privacy-first: Your profile and documents stay on your device in local storage. No Aadhaar number or bank password is required.',
+    navHome: 'Home',
+    navExplore: 'Explore',
+    navApplications: 'Applications',
+    navDocuments: 'Documents',
+    navProfile: 'Profile',
+    greeting: 'Welcome to WelFair',
+    voiceTitle: 'Ask WelFair by Voice or Text',
+    voicePlaceholder: 'e.g., I am a 45-year-old farmer from Karnataka with Rs. 1.5 lakh income...',
+    speakNow: 'Tap Mic to Speak',
+    listening: 'Listening...',
+    searchPlaceholder: 'Search schemes, categories, or benefits...',
+    profileCompletion: 'Profile Completion',
+    recommendedSchemes: 'Recommended Schemes',
+    categories: 'Scheme Categories',
+    savedSchemes: 'Saved Schemes',
+    applicationProgress: 'Application Progress',
+    documentReadiness: 'Document Readiness',
+    offlineBanner: 'You are offline. Saved schemes, roadmaps, and document checklists remain available.',
+    installApp: 'Install WelFair App',
+    listenAloud: 'Listen Aloud',
+    stopListening: 'Stop Audio',
+  },
+  hi: {
+    appName: 'WelFair (वेलफेयर)',
+    tagline: 'सरकारी कल्याण योजनाओं की खोज करें, पात्रता जांचें और आवेदन के लिए तैयार हों।',
+    continueGuest: 'अतिथि के रूप में जारी रखें',
+    createProfile: 'स्थानीय प्रोफ़ाइल बनाएं',
+    selectLanguage: 'अपनी पसंदीदा भाषा चुनें',
+    privacyNote:
+      'गोपनीयता-प्रथम: आपकी प्रोफ़ाइल और दस्तावेज़ आपके डिवाइस पर सुरक्षित रहते हैं। आधार नंबर या बैंक पासवर्ड आवश्यक नहीं है।',
+    navHome: 'होम',
+    navExplore: 'खोजें',
+    navApplications: 'आवेदन',
+    navDocuments: 'दस्तावेज़',
+    navProfile: 'प्रोफ़ाइल',
+    greeting: 'WelFair में आपका स्वागत है',
+    voiceTitle: 'आवाज़ या टेक्स्ट से WelFair से पूछें',
+    voicePlaceholder: 'उदा., मैं कर्नाटक का 45 वर्षीय किसान हूँ, वार्षिक आय 1.5 लाख रुपये है...',
+    speakNow: 'बोलने के लिए माइक दबाएं',
+    listening: 'सुन रहा है...',
+    searchPlaceholder: 'योजनाएं, श्रेणियां या लाभ खोजें...',
+    profileCompletion: 'प्रोफ़ाइल पूर्णता',
+    recommendedSchemes: 'अनुशंसित योजनाएं',
+    categories: 'योजना श्रेणियां',
+    savedSchemes: 'सहेजी गई योजनाएं',
+    applicationProgress: 'आवेदन प्रगति',
+    documentReadiness: 'दस्तावेज़ तैयारी',
+    offlineBanner: 'आप ऑफ़लाइन हैं। सहेजी गई योजनाएं, रोडमैप और दस्तावेज़ चेकलिस्ट उपलब्ध हैं।',
+    installApp: 'WelFair ऐप इंस्टॉल करें',
+    listenAloud: 'सुनें',
+    stopListening: 'रोकें',
+  },
+  kn: {
+    appName: 'WelFair (ವೆಲ್‌ಫೇರ್)',
+    tagline: 'ಸರ್ಕಾರಿ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ, ಅರ್ಹತೆ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಅರ್ಜಿಗೆ ಸಿದ್ಧರಾಗಿ.',
+    continueGuest: 'ಅತಿಥಿಯಾಗಿ ಮುಂದುವರಿಯಿರಿ',
+    createProfile: 'ಸ್ಥಳೀಯ ಪ್ರೊಫೈಲ್ ರಚಿಸಿ',
+    selectLanguage: 'ನಿಮ್ಮ ಆದ್ಯತೆಯ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ',
+    privacyNote:
+      'ಗೌಪ್ಯತೆ-ಮೊದಲು: ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಮತ್ತು ದಾಖಲೆಗಳು ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಉಳಿಯುತ್ತವೆ. ಆಧಾರ್ ಸಂಖ್ಯೆ ಅಥವಾ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ವರ್ಡ್ ಅಗತ್ಯವಿಲ್ಲ.',
+    navHome: 'ಮುಖಪುಟ',
+    navExplore: 'ಹುಡುಕಿ',
+    navApplications: 'ಅರ್ಜಿಗಳು',
+    navDocuments: 'ದಾಖಲೆಗಳು',
+    navProfile: 'ಪ್ರೊಫೈಲ್',
+    greeting: 'WelFair ಗೆ ಸ್ವಾಗತ',
+    voiceTitle: 'ಧ್ವನಿ ಅಥವಾ ಪಠ್ಯದ ಮೂಲಕ WelFair ಕೇಳಿ',
+    voicePlaceholder: 'ಉದಾ., ನಾನು ಕರ್ನಾಟಕದ 45 ವರ್ಷದ ರೈತ, ವಾರ್ಷಿಕ ಆದಾಯ ರೂ. 1.5 ಲಕ್ಷ...',
+    speakNow: 'ಮಾತನಾಡಲು ಮೈಕ್ ಒತ್ತಿರಿ',
+    listening: 'ಕೇಳುತ್ತಿದೆ...',
+    searchPlaceholder: 'ಯೋಜನೆಗಳು, ವರ್ಗಗಳು ಅಥವಾ ಪ್ರಯೋಜನಗಳನ್ನು ಹುಡುಕಿ...',
+    profileCompletion: 'ಪ್ರೊಫೈಲ್ ಪೂರ್ಣತೆ',
+    recommendedSchemes: 'ಶಿಫಾರಸು ಮಾಡಿದ ಯೋಜನೆಗಳು',
+    categories: 'ಯೋಜನೆ ವರ್ಗಗಳು',
+    savedSchemes: 'ಉಳಿಸಿದ ಯೋಜನೆಗಳು',
+    applicationProgress: 'ಅರ್ಜಿ ಪ್ರಗತಿ',
+    documentReadiness: 'ದಾಖಲೆ ಸಿದ್ಧತೆ',
+    offlineBanner: 'ನೀವು ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿದ್ದೀರಿ. ಉಳಿಸಿದ ಯೋಜನೆಗಳು, ಮಾರ್ಗಸೂಚಿ ಮತ್ತು ದಾಖಲೆ ಪಟ್ಟಿಗಳು ಲಭ್ಯವಿವೆ.',
+    installApp: 'WelFair ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ',
+    listenAloud: 'ಕೇಳಿಸಿ',
+    stopListening: 'ನಿಲ್ಲಿಸಿ',
+  },
+}
+
+export function t(lang: LanguageCode, key: string): string {
+  return TRANSLATIONS[lang]?.[key] ?? TRANSLATIONS.en?.[key] ?? key
+}

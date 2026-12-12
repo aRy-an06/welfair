@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+:root {
+  --wf-bg-start: #171A21;
+  --wf-bg-mid: #1E222C;
+  --wf-bg-end: #171A21;
+  --wf-surface: #1F232D;
+  --wf-surface-alt: #252A36;
+  --wf-surface-inset: #171A21;
+  --wf-sidebar-top: #1D212B;
+  --wf-sidebar-bottom: #171A21;
+  --wf-border: rgba(133, 138, 146, 0.24);
+  --wf-border-strong: rgba(230, 231, 233, 0.45);
+  --wf-text: #E6E7E9;
+  --wf-muted: #858A92;
+  --wf-cta-bg: #E6E7E9;
+  --wf-cta-hover: #FFFFFF;
+  --wf-cta-text: #171A21;
+  --wf-pill-bg: rgba(230, 231, 233, 0.12);
+  --wf-pill-text: #E6E7E9;
+}
+
+[data-theme="light"] {
+  --wf-bg-start: #EAD7D5;
+  --wf-bg-mid: #DFCBE0;
+  --wf-bg-end: #EAD7D5;
+  --wf-surface: #F4E7E6;
+  --wf-surface-alt: #DCCCE2;
+  --wf-surface-inset: #EAD7D5;
+  --wf-sidebar-top: #E6D1D3;
+  --wf-sidebar-bottom: #D7C5DC;
+  --wf-border: rgba(32, 90, 97, 0.22);
+  --wf-border-strong: rgba(32, 90, 97, 0.55);
+  --wf-text: #205A61;
+  --wf-muted: #466E74;
+  --wf-cta-bg: #205A61;
+  --wf-cta-hover: #17454B;
+  --wf-cta-text: #EAD7D5;
+  --wf-pill-bg: rgba(179, 161, 198, 0.35);
+  --wf-pill-text: #205A61;
+}
+
+html {
+  background-color: var(--wf-bg-start);
+  overscroll-behavior-y: none;
+}
+
+body {
+  background: linear-gradient(165deg, var(--wf-bg-start) 0%, var(--wf-bg-mid) 50%, var(--wf-bg-end) 100%);
+  min-height: 100vh;
+  color: var(--wf-text);
+  font-family: "Plus Jakarta Sans", "Noto Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", "Noto Sans Kannada", sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overflow-x: hidden;
+  transition: background-color 300ms ease, color 300ms ease;
+}
+
+button, a, input, select, textarea {
+  touch-action: manipulation;
+}
+
+@keyframes wf-fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes wf-page-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes wf-mic-pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(179, 161, 198, 0.38);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 10px rgba(179, 161, 198, 0);
+  }
+}
+
+.wf-page-enter {
+  animation: wf-page-enter 360ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.wf-fade-up {
+  animation: wf-fade-up 440ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.wf-stagger-1 { animation-delay: 60ms; }
+.wf-stagger-2 { animation-delay: 120ms; }
+.wf-stagger-3 { animation-delay: 180ms; }
+
+.wf-mic-active {
+  animation: wf-mic-pulse 1.8s ease-in-out infinite;
+}
+
+.wf-scroll-shell {
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+}
+
+.wf-card-interactive {
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 280ms ease,
+              border-color 240ms ease,
+              background-color 240ms ease;
+}
+
+.wf-card-interactive:hover {
+  transform: translate3d(0, -3px, 0);
+  box-shadow: 0 14px 30px -14px rgba(0, 0, 0, 0.35);
+}
+
+.wf-btn-press {
+  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1),
+              background-color 200ms ease,
+              border-color 200ms ease,
+              color 200ms ease;
+}
+
+.wf-btn-press:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* Light-theme readable status tints */
+[data-theme="light"] .wf-status-eligible {
+  background-color: rgba(32, 90, 97, 0.14);
+  color: #16494F;
+  border-color: rgba(32, 90, 97, 0.35);
+}
+
+[data-theme="light"] .wf-status-potential {
+  background-color: rgba(179, 161, 198, 0.35);
+  color: #205A61;
+  border-color: rgba(32, 90, 97, 0.32);
+}
+
+[data-theme="light"] .wf-status-ineligible {
+  background-color: rgba(158, 47, 47, 0.14);
+  color: #7D1E1E;
+  border-color: rgba(158, 47, 47, 0.32);
+}
+
+[data-theme="light"] .wf-status-info {
+  background-color: rgba(179, 161, 198, 0.25);
+  color: #205A61;
+  border-color: rgba(32, 90, 97, 0.25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wf-page-enter,
+  .wf-fade-up,
+  .wf-mic-active {
+    animation: none !important;
+  }
+  .wf-scroll-shell,
+  .wf-card-interactive,
+  .wf-btn-press {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}

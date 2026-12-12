@@ -1,0 +1,27 @@
+{
+  "name": "WelFair",
+  "short_name": "WelFair",
+  "description": "AI-Powered Government Welfare Discovery and Application Readiness Platform for Indian citizens.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#171A21",
+  "background_color": "#171A21",
+  "lang": "en-IN",
+  "categories": ["government", "utilities", "social"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
