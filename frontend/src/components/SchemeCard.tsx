@@ -2,6 +2,7 @@ import React from 'react'
 import { ArrowRight, Bookmark, Volume2 } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 import { useApp } from '../contexts/AppContext'
+import { translateTextForSpeech } from '../hooks/useAutoTranslate'
 import { useSpeech } from '../hooks/useSpeech'
 import type { EligibilityResult, Scheme } from '../types/welfair'
 import { EligibilityBadge } from './EligibilityBadge'
@@ -17,13 +18,14 @@ export const SchemeCard: React.FC<SchemeCardProps> = ({ scheme, eligibility }) =
   const { speak, stopSpeaking, isSpeaking, ttsSupported } = useSpeech(language)
   const saved = isSchemeSaved(scheme.id)
 
-  const handleListen = (e: React.MouseEvent) => {
+  const handleListen = async (e: React.MouseEvent) => {
     e.stopPropagation()
     if (isSpeaking) {
       stopSpeaking()
     } else {
       const text = `${scheme.name}. ${scheme.description}. Benefit: ${scheme.benefits[0] || ''}`
-      speak(text)
+      const localized = await translateTextForSpeech(text, language)
+      speak(localized)
     }
   }
 

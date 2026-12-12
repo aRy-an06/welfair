@@ -17,6 +17,7 @@ import {
 import { useNavigate, useParams } from 'react-router-dom'
 import { EligibilityBadge } from '../components/EligibilityBadge'
 import { useApp } from '../contexts/AppContext'
+import { translateTextForSpeech } from '../hooks/useAutoTranslate'
 import { useSpeech } from '../hooks/useSpeech'
 import { fetchSchemeById } from '../services/api'
 import type { Scheme } from '../types/welfair'
@@ -334,12 +335,13 @@ export const SchemeDetailPage: React.FC = () => {
     },
   ]
 
-  const readFullRoadmap = () => {
+  const readFullRoadmap = async () => {
     if (isSpeaking) {
       stopSpeaking()
     } else {
       const summary = `${scheme.name}. ${scheme.description}. Benefits: ${scheme.benefits.join('. ')}. Application steps: ${scheme.application_process.join('. ')}`
-      speak(summary)
+      const localized = await translateTextForSpeech(summary, language)
+      speak(localized)
     }
   }
 
